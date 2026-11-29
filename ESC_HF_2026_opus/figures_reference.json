@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "dataset": "ESC 2026 heart failure figure-extraction gold (Opus)",
+  "source": {
+    "filename": "ESC HF 2026.pdf",
+    "pages": 112,
+    "sha256": "a43de166e39ce0344d7aa5bdc90b9afccc37259eacca0dfa8958de5220ac6038"
+  },
+  "coordinate_space": "CropBox top-left, PDF points, source page. Figure boxes exclude the caption.",
+  "method": {
+    "bbox_frame": "the red ESC frame above the 'Figure N' caption, grown to the drawings and text that touch it within 12 pt (the ESC logo on the bottom edge); every box checked on a render",
+    "content_type": "what the graphic is, labelled from the figure alone: decision_algorithm, action_steps, threshold_scale, table_graphic, concept_diagram, infographic",
+    "caption": "caption title sentence from the PDF text layer, figure number included",
+    "route_class": "derived from content_type: decision_algorithm, action_steps, threshold_scale -> flowchart-kept; table_graphic -> table-from-image; the rest -> illustration-noted. acceptable_route_classes lists defensible alternatives (ambiguous)",
+    "flowchart_anchors": "numeric values (thresholds, ranges, units) from the PDF text layer inside the figure box, superscripts blanked; bare step numbers and gauge ticks excluded. Figures whose labels are images (no text layer) were transcribed from renders"
+  },
+  "figures": [
+    {
+      "id": "fig1",
+      "source_page": 10,
+      "label": "Figure 1 Central illustration. Management of heart failure",
+      "caption_key": "Figure 1 Central illustration. Management of heart failure",
+      "content_type": "threshold_scale",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        146.5,
+        70.4,
+        454.4,
+        461.2
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept",
+        "illustration-noted",
+        "table-from-image"
+      ],
+      "ambiguous": true,
+      "flowchart_anchors": [
+        ">70 bpm"
+      ]
+    },
+    {
+      "id": "fig2",
+      "source_page": 17,
+      "label": "Figure 2 Heart failure stages and classifications",
+      "caption_key": "Figure 2 Heart failure stages and classifications",
+      "content_type": "table_graphic",
+      "kind": "table_image",
+      "bbox_xyxy": [
+        92.1,
+        281.0,
+        498.0,
+        649.4
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "table-from-image",
+      "acceptable_route_classes": [
+        "table-from-image",
+        "illustration-noted",
+        "flowchart-kept"
+      ],
+      "ambiguous": true,
+      "table_ref": "fig2-hf-stages"
+    },
+    {
+      "id": "fig3",
+      "source_page": 18,
+      "label": "Figure 3 New nomenclature for heart failure therapies",
+      "caption_key": "Figure 3 New nomenclature for heart failure therapies",
+      "content_type": "concept_diagram",
+      "kind": "illustration",
+      "bbox_xyxy": [
+        69.6,
+        360.7,
+        531.5,
+        711.6
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "illustration-noted",
+      "acceptable_route_classes": [
+        "illustration-noted"
+      ]
+    },
+    {
+      "id": "fig4",
+      "source_page": 23,
+      "label": "Figure 4 Diagnostic algorithm for chronic heart failure presenting in the outpatient or community setting",
+      "caption_key": "Figure 4 Diagnostic algorithm for chronic heart failure presenting in the outpatient or community setting",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        74.1,
+        65.1,
+        514.1,
+        660.4
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "≥125 pg/mL",
+        "<50 years",
+        "≥250 pg/mL",
+        "50-74 years",
+        "≥500 pg/mL",
+        "≥75 years",
+        "≥35 pg/mL",
+        "<50%",
+        "≥50%"
+      ]
+    },
+    {
+      "id": "fig5",
+      "source_page": 26,
+      "label": "Figure 5 Major contributing causes of heart failure with reduced ejection fraction",
+      "caption_key": "Figure 5 Major contributing causes of heart failure with reduced ejection fraction",
+      "content_type": "concept_diagram",
+      "kind": "illustration",
+      "bbox_xyxy": [
+        65.8,
+        75.7,
+        535.1,
+        590.2
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "illustration-noted",
+      "acceptable_route_classes": [
+        "illustration-noted"
+      ]
+    },
+    {
+      "id": "fig6",
+      "source_page": 27,
+      "label": "Figure 6 Major risk factors of heart failure with preserved ejection fraction",
+      "caption_key": "Figure 6 Major risk factors of heart failure with preserved ejection fraction",
+      "content_type": "concept_diagram",
+      "kind": "illustration",
+      "bbox_xyxy": [
+        56.4,
+        75.9,
+        535.4,
+        601.1
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "illustration-noted",
+      "acceptable_route_classes": [
+        "illustration-noted"
+      ]
+    },
+    {
+      "id": "fig7",
+      "source_page": 28,
+      "label": "Figure 7 Multiparametric approach to aetiology assessment in heart failure",
+      "caption_key": "Figure 7 Multiparametric approach to aetiology assessment in heart failure",
+      "content_type": "action_steps",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        89.5,
+        281.8,
+        509.9,
+        688.7
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept",
+        "illustration-noted"
+      ],
+      "ambiguous": true,
+      "flowchart_anchors": []
+    },
+    {
+      "id": "fig8",
+      "source_page": 29,
+      "label": "Figure 8 Diagnosis of heart failure due to ischaemic aetiology",
+      "caption_key": "Figure 8 Diagnosis of heart failure due to ischaemic aetiology",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        96.9,
+        389.6,
+        493.0,
+        703.9
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept",
+        "illustration-noted"
+      ],
+      "ambiguous": true,
+      "flowchart_anchors": []
+    },
+    {
+      "id": "fig9",
+      "source_page": 31,
+      "label": "Figure 9 Diagnosing arrhythmia-associated heart failure and heart failure with abnormal cardiac conduction",
+      "caption_key": "Figure 9 Diagnosing arrhythmia-associated heart failure and heart failure with abnormal cardiac conduction",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        118.8,
+        60.5,
+        470.8,
+        530.7
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept",
+        "illustration-noted"
+      ],
+      "ambiguous": true,
+      "flowchart_anchors": [
+        "≥10%"
+      ]
+    },
+    {
+      "id": "fig10",
+      "source_page": 40,
+      "label": "Figure 10 Indications for cardiac resynchronization therapy in heart failure",
+      "caption_key": "Figure 10 Indications for cardiac resynchronization therapy in heart failure",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        95.9,
+        383.5,
+        506.7,
+        649.8
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "≤35%",
+        "≥150 ms",
+        "130–149 ms",
+        "<130 ms"
+      ]
+    },
+    {
+      "id": "fig11",
+      "source_page": 43,
+      "label": "Figure 11 Diagnosing decompensated heart failure",
+      "caption_key": "Figure 11 Diagnosing decompensated heart failure",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        103.8,
+        65.8,
+        485.2,
+        520.3
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "≥300"
+      ]
+    },
+    {
+      "id": "fig12",
+      "source_page": 45,
+      "label": "Figure 12 Phases and goals for in-hospital management of decompensated heart failure",
+      "caption_key": "Figure 12 Phases and goals for in-hospital management of decompensated heart failure",
+      "content_type": "table_graphic",
+      "kind": "table_image",
+      "bbox_xyxy": [
+        77.3,
+        74.6,
+        512.3,
+        460.1
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "table-from-image",
+      "acceptable_route_classes": [
+        "table-from-image",
+        "flowchart-kept"
+      ],
+      "ambiguous": true,
+      "table_ref": "fig12-phases-goals"
+    },
+    {
+      "id": "fig13",
+      "source_page": 46,
+      "label": "Figure 13 Initial management of decompensated heart failure",
+      "caption_key": "Figure 13 Initial management of decompensated heart failure",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        71.2,
+        65.2,
+        526.0,
+        397.3
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": []
+    },
+    {
+      "id": "fig14",
+      "source_page": 47,
+      "label": "Figure 14 Tools used for assessment of decongestion during the pre-discharge phase",
+      "caption_key": "Figure 14 Tools used for assessment of decongestion during the pre-discharge phase",
+      "content_type": "threshold_scale",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        74.8,
+        68.6,
+        514.8,
+        458.5
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept",
+        "table-from-image",
+        "illustration-noted"
+      ],
+      "ambiguous": true,
+      "flowchart_anchors": [
+        "1–2",
+        "≥30%",
+        "<1500 pg/mL",
+        "<250 pg/mL",
+        "<10",
+        ">5",
+        "<15",
+        "<2",
+        ">130 ms",
+        "<2.8 m/s",
+        "<21 mm",
+        ">50%",
+        "<5 B-lines",
+        "<15 B-lines"
+      ]
+    },
+    {
+      "id": "fig15",
+      "source_page": 49,
+      "label": "Figure 15 Management of decongestion",
+      "caption_key": "Figure 15 Management of decongestion",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        79.8,
+        67.4,
+        510.1,
+        644.6
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "24 h",
+        "40 mg",
+        "2 h",
+        "≥70 mmol/L",
+        "6h",
+        "≥100 mL/h",
+        "12 h",
+        "2–6 h"
+      ]
+    },
+    {
+      "id": "fig16",
+      "source_page": 53,
+      "label": "Figure 16 Triage and timely referral of patients with advanced heart failure",
+      "caption_key": "Figure 16 Triage and timely referral of patients with advanced heart failure",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        114.6,
+        60.5,
+        475.0,
+        331.5
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": []
+    },
+    {
+      "id": "fig17",
+      "source_page": 55,
+      "label": "Figure 17 INTERMACS classification",
+      "caption_key": "Figure 17 INTERMACS classification",
+      "content_type": "table_graphic",
+      "kind": "table_image",
+      "bbox_xyxy": [
+        97.0,
+        66.0,
+        488.2,
+        566.4
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "table-from-image",
+      "acceptable_route_classes": [
+        "table-from-image",
+        "illustration-noted"
+      ],
+      "ambiguous": true,
+      "table_ref": "fig17-intermacs"
+    },
+    {
+      "id": "fig18",
+      "source_page": 56,
+      "label": "Figure 18 Treatment for advanced heart failure",
+      "caption_key": "Figure 18 Treatment for advanced heart failure",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        105.2,
+        60.4,
+        495.7,
+        492.0
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "3–4",
+        ">4"
+      ]
+    },
+    {
+      "id": "fig19",
+      "source_page": 61,
+      "label": "Figure 19 Management of coronary artery disease in patients with heart failure",
+      "caption_key": "Figure 19 Management of coronary artery disease in patients with heart failure",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        124.0,
+        235.6,
+        466.3,
+        662.8
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "≤35%"
+      ]
+    },
+    {
+      "id": "fig20",
+      "source_page": 63,
+      "label": "Figure 20 Management of secondary mitral regurgitation in patients with heart failure with reduced ejection fraction",
+      "caption_key": "Figure 20 Management of secondary mitral regurgitation in patients with heart failure with reduced ejection fraction",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        88.9,
+        65.0,
+        499.6,
+        408.0
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": []
+    },
+    {
+      "id": "fig21",
+      "source_page": 70,
+      "label": "Figure 21 Core members of the heart failure team with expanded team members depending on patient needs and local availability",
+      "caption_key": "Figure 21 Core members of the heart failure team with expanded team members depending on patient needs and local availability",
+      "content_type": "concept_diagram",
+      "kind": "illustration",
+      "bbox_xyxy": [
+        100.1,
+        68.2,
+        500.9,
+        706.6
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "illustration-noted",
+      "acceptable_route_classes": [
+        "illustration-noted",
+        "table-from-image"
+      ],
+      "ambiguous": true
+    },
+    {
+      "id": "fig22",
+      "source_page": 73,
+      "label": "Figure 22 Long-term follow-up of patients with stable heart failure—what—when—who",
+      "caption_key": "Figure 22 Long-term follow-up of patients with stable heart failure—what—when—who",
+      "content_type": "table_graphic",
+      "kind": "table_image",
+      "bbox_xyxy": [
+        51.1,
+        65.1,
+        535.0,
+        411.4
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "table-from-image",
+      "acceptable_route_classes": [
+        "table-from-image",
+        "flowchart-kept"
+      ],
+      "ambiguous": true,
+      "table_ref": "fig22-follow-up"
+    },
+    {
+      "id": "fig23",
+      "source_page": 76,
+      "label": "Figure 23 Diagnosis and treatment of cardiac amyloidosis in heart failure patients",
+      "caption_key": "Figure 23 Diagnosis and treatment of cardiac amyloidosis in heart failure patients",
+      "content_type": "decision_algorithm",
+      "kind": "flowchart",
+      "bbox_xyxy": [
+        106.6,
+        66.0,
+        492.9,
+        663.9
+      ],
+      "bbox_method": "bbox_frame",
+      "route_class": "flowchart-kept",
+      "acceptable_route_classes": [
+        "flowchart-kept"
+      ],
+      "flowchart_anchors": [
+        "2–3",
+        "6–12 months"
+      ]
+    }
+  ]
+}
