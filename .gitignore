@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# PaddleOCR-VL local runtime: recreate from requirements-lock.txt,
+# mlx-vlm-commit.txt and the Hugging Face model, never commit
+paddleocr-local/.venv/
+paddleocr-local/models/
+paddleocr-local/mlx-vlm/
+paddleocr-local/input/
+paddleocr-local/output/
