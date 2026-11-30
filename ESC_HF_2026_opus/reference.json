@@ -1,0 +1,6150 @@
+{
+  "schema_version": 1,
+  "dataset": "esc-hf-2026-gold-opus",
+  "source": {
+    "filename": "ESC HF 2026.pdf",
+    "pages": 112,
+    "sha256": "a43de166e39ce0344d7aa5bdc90b9afccc37259eacca0dfa8958de5220ac6038"
+  },
+  "coordinate_space": "CropBox top-left, PDF points. Figure boxes exclude the caption.",
+  "parts": [
+    {
+      "stem": "00_Front_Matter",
+      "first_source_page": 1,
+      "last_source_page": 6,
+      "source_type": "digital"
+    },
+    {
+      "stem": "01_1. Preamble",
+      "first_source_page": 7,
+      "last_source_page": 8,
+      "source_type": "digital"
+    },
+    {
+      "stem": "02_2. Introduction",
+      "first_source_page": 9,
+      "last_source_page": 14,
+      "source_type": "digital"
+    },
+    {
+      "stem": "03_3. Definition, epidemiology, and classifications",
+      "first_source_page": 15,
+      "last_source_page": 18,
+      "source_type": "digital"
+    },
+    {
+      "stem": "04_4. Prevention of heart failure",
+      "first_source_page": 19,
+      "last_source_page": 20,
+      "source_type": "digital"
+    },
+    {
+      "stem": "05_5. Diagnosis of chronic heart failure",
+      "first_source_page": 21,
+      "last_source_page": 30,
+      "source_type": "digital"
+    },
+    {
+      "stem": "06_6. Management of chronic heart failure",
+      "first_source_page": 31,
+      "last_source_page": 41,
+      "source_type": "digital"
+    },
+    {
+      "stem": "07_7. Decompensated heart failure",
+      "first_source_page": 42,
+      "last_source_page": 51,
+      "source_type": "digital"
+    },
+    {
+      "stem": "08_8. Advanced heart failure",
+      "first_source_page": 52,
+      "last_source_page": 57,
+      "source_type": "digital"
+    },
+    {
+      "stem": "09_9. Cardiovascular comorbidities",
+      "first_source_page": 58,
+      "last_source_page": 64,
+      "source_type": "digital"
+    },
+    {
+      "stem": "10_10. Non-cardiovascular comorbidities",
+      "first_source_page": 65,
+      "last_source_page": 68,
+      "source_type": "digital"
+    },
+    {
+      "stem": "11_11. Multidisciplinary team management, long-term follow-up, and patient care",
+      "first_source_page": 69,
+      "last_source_page": 73,
+      "source_type": "digital"
+    },
+    {
+      "stem": "12_12. Specific conditions",
+      "first_source_page": 74,
+      "last_source_page": 76,
+      "source_type": "digital"
+    },
+    {
+      "stem": "13_13. Key messages",
+      "first_source_page": 77,
+      "last_source_page": 77,
+      "source_type": "digital"
+    },
+    {
+      "stem": "14_14. Gaps in evidence",
+      "first_source_page": 78,
+      "last_source_page": 79,
+      "source_type": "digital"
+    },
+    {
+      "stem": "17_17. Author information",
+      "first_source_page": 80,
+      "last_source_page": 80,
+      "source_type": "digital"
+    },
+    {
+      "stem": "19_19. References",
+      "first_source_page": 81,
+      "last_source_page": 112,
+      "source_type": "digital"
+    }
+  ],
+  "pages": [
+    {
+      "source_page": 1,
+      "part": "00_Front_Matter",
+      "part_page": 1,
+      "printed_label": null,
+      "source_type": "digital",
+      "text_anchors": [
+        "the special contribution of the Heart",
+        "The European Society of Cardiology 2026."
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 2,
+      "part": "00_Front_Matter",
+      "part_page": 2,
+      "printed_label": "5347",
+      "source_type": "digital",
+      "text_anchors": [
+        "(HFrEF) • Heart failure with preserved",
+        "heart failure • Stages of heart"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 3,
+      "part": "00_Front_Matter",
+      "part_page": 3,
+      "printed_label": "5348",
+      "source_type": "digital",
+      "text_anchors": [
+        "Angiotensin II type 1 receptor blockers",
+        "Cardiac imaging in heart failure: a"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 4,
+      "part": "00_Front_Matter",
+      "part_page": 4,
+      "printed_label": "5349",
+      "source_type": "digital",
+      "text_anchors": [
+        "Anxiety, depression, and cognitive impairment .......",
+        "Epidemiology, definition, prognosis, and referral ......"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 5,
+      "part": "00_Front_Matter",
+      "part_page": 5,
+      "printed_label": "5350",
+      "source_type": "digital",
+      "text_anchors": [
+        "and cardiac rehabilitation (see Evidence Tables",
+        "13 SCAI classification for cardiogenic shock"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 6,
+      "part": "00_Front_Matter",
+      "part_page": 6,
+      "printed_label": "5351",
+      "source_type": "digital",
+      "text_anchors": [
+        "5 Major contributing causes of heart",
+        "21 Core members of the heart"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 7,
+      "part": "01_1. Preamble",
+      "part_page": 1,
+      "printed_label": "5352",
+      "source_type": "digital",
+      "text_anchors": [
+        "responsibility to verify the rules and",
+        "recommendations are described in Table 1."
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 8,
+      "part": "01_1. Preamble",
+      "part_page": 2,
+      "printed_label": "5353",
+      "source_type": "digital",
+      "text_anchors": [
+        "an iterative process of deliberations, a",
+        "rules concerning healthcare, the specific situation"
+      ],
+      "visible_tables_and_figures": [
+        "Table 1"
+      ]
+    },
+    {
+      "source_page": 9,
+      "part": "02_2. Introduction",
+      "part_page": 1,
+      "printed_label": "5354",
+      "source_type": "digital",
+      "text_anchors": [
+        "these guidelines, we have redefined the",
+        "for HF. Since the publication of"
+      ],
+      "visible_tables_and_figures": [
+        "Table 2",
+        "Table 3"
+      ]
+    },
+    {
+      "source_page": 10,
+      "part": "02_2. Introduction",
+      "part_page": 2,
+      "printed_label": "5355",
+      "source_type": "digital",
+      "text_anchors": [
+        "new and old, have been regraded",
+        "included these in the recommendations, if"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 1"
+      ]
+    },
+    {
+      "source_page": 11,
+      "part": "02_2. Introduction",
+      "part_page": 3,
+      "printed_label": "5356",
+      "source_type": "digital",
+      "text_anchors": [
+        "these topics are not addressed in",
+        "Table 5 highlights the new recommendations"
+      ],
+      "visible_tables_and_figures": [
+        "Table 5",
+        "Table 4"
+      ]
+    },
+    {
+      "source_page": 12,
+      "part": "02_2. Introduction",
+      "part_page": 4,
+      "printed_label": "5357",
+      "source_type": "digital",
+      "text_anchors": [
+        "MCS is not recommended in unselected",
+        "exercise training outside exercise-based cardiac rehabilitation"
+      ],
+      "visible_tables_and_figures": [
+        "Table 5 (continued)"
+      ]
+    },
+    {
+      "source_page": 13,
+      "part": "02_2. Introduction",
+      "part_page": 5,
+      "printed_label": "5358",
+      "source_type": "digital",
+      "text_anchors": [
+        "BTT, bridge to transplantation; CIED, cardiac",
+        "pre-test probability of CAD and the"
+      ],
+      "visible_tables_and_figures": [
+        "Table 6",
+        "Table 5 (continued)"
+      ]
+    },
+    {
+      "source_page": 14,
+      "part": "02_2. Introduction",
+      "part_page": 6,
+      "printed_label": "5359",
+      "source_type": "digital",
+      "text_anchors": [
+        "with optimal FMT to reduce the",
+        "improve symptoms and reduce the risk"
+      ],
+      "visible_tables_and_figures": [
+        "Table 6 (continued)"
+      ]
+    },
+    {
+      "source_page": 15,
+      "part": "03_3. Definition, epidemiology, and classifications",
+      "part_page": 1,
+      "printed_label": "5360",
+      "source_type": "digital",
+      "text_anchors": [
+        "caused by structural and/or functional abnormalities",
+        "prevalence of HF is estimated to"
+      ],
+      "visible_tables_and_figures": [
+        "Table 6 (continued)"
+      ]
+    },
+    {
+      "source_page": 16,
+      "part": "03_3. Definition, epidemiology, and classifications",
+      "part_page": 2,
+      "printed_label": "5361",
+      "source_type": "digital",
+      "text_anchors": [
+        "currently 2–13 per 1000 person-years in",
+        "depending both on the modality and"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 17,
+      "part": "03_3. Definition, epidemiology, and classifications",
+      "part_page": 3,
+      "printed_label": "5362",
+      "source_type": "digital",
+      "text_anchors": [
+        "additional classification based on HF stages",
+        "in the 2013 ACCF/AHA Guideline for"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 2"
+      ]
+    },
+    {
+      "source_page": 18,
+      "part": "03_3. Definition, epidemiology, and classifications",
+      "part_page": 4,
+      "printed_label": "5363",
+      "source_type": "digital",
+      "text_anchors": [
+        "therapies are crucial to improving the",
+        "that have a recommendation in the"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 3"
+      ]
+    },
+    {
+      "source_page": 19,
+      "part": "04_4. Prevention of heart failure",
+      "part_page": 1,
+      "printed_label": "5364",
+      "source_type": "digital",
+      "text_anchors": [
+        "unsaturated fats have been associated with",
+        "to modestly lower HF events in"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 1"
+      ]
+    },
+    {
+      "source_page": 20,
+      "part": "04_4. Prevention of heart failure",
+      "part_page": 2,
+      "printed_label": "5365",
+      "source_type": "digital",
+      "text_anchors": [
+        "are outlined in the 2026 ESC",
+        "heart disease have led to an"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 1 (continued)"
+      ]
+    },
+    {
+      "source_page": 21,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 1,
+      "printed_label": "5366",
+      "source_type": "digital",
+      "text_anchors": [
+        "modification is warranted as they are",
+        "in the combined endpoint of mortality,"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 2"
+      ]
+    },
+    {
+      "source_page": 22,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 2,
+      "printed_label": "5367",
+      "source_type": "digital",
+      "text_anchors": [
+        "based on severity of symptoms and",
+        "the higher the natriuretic peptide level"
+      ],
+      "visible_tables_and_figures": [
+        "Table 7",
+        "Table 8"
+      ]
+    },
+    {
+      "source_page": 23,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 3,
+      "printed_label": "5368",
+      "source_type": "digital",
+      "text_anchors": [
+        "CXR, chest X-ray; ECG, electrocardiogram; HbA1c,",
+        "natriuretic peptide; POCUS, point-of-care ultrasound; TSAT,"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 4"
+      ]
+    },
+    {
+      "source_page": 24,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 4,
+      "printed_label": "5369",
+      "source_type": "digital",
+      "text_anchors": [
+        "investigations in all patients with suspected",
+        "initial baseline investigations, because the Kidney"
+      ],
+      "visible_tables_and_figures": [
+        "Table 9",
+        "Recommendation Table 3"
+      ]
+    },
+    {
+      "source_page": 25,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 5,
+      "printed_label": "5370",
+      "source_type": "digital",
+      "text_anchors": [
+        "a precise value is only given",
+        "gold standard, confirmatory test for the"
+      ],
+      "visible_tables_and_figures": [
+        "Table 10"
+      ]
+    },
+    {
+      "source_page": 26,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 6,
+      "printed_label": "5371",
+      "source_type": "digital",
+      "text_anchors": [
+        "valvular findings dependent on cause (e.g.",
+        "assessment is often sufficient, and before"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 5"
+      ]
+    },
+    {
+      "source_page": 27,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 7,
+      "printed_label": "5372",
+      "source_type": "digital",
+      "text_anchors": [
+        "an underlying cardiomyopathy is suspected or",
+        "the cause of unexplained dyspnoea and/or"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 6"
+      ]
+    },
+    {
+      "source_page": 28,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 8,
+      "printed_label": "5373",
+      "source_type": "digital",
+      "text_anchors": [
+        "and prognostic guidance, result in cascade",
+        "that may not be apparent at"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 7"
+      ]
+    },
+    {
+      "source_page": 29,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 9,
+      "printed_label": "5374",
+      "source_type": "digital",
+      "text_anchors": [
+        "HFrEF with a high likelihood of",
+        "of aetiology is essential in HF,"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 8"
+      ]
+    },
+    {
+      "source_page": 30,
+      "part": "05_5. Diagnosis of chronic heart failure",
+      "part_page": 10,
+      "printed_label": "5375",
+      "source_type": "digital",
+      "text_anchors": [
+        "arrhythmia-associated HF is important in patients",
+        "to detect reversible/treatable causes of heart"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 4"
+      ]
+    },
+    {
+      "source_page": 31,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 1,
+      "printed_label": "5376",
+      "source_type": "digital",
+      "text_anchors": [
+        "Task Force have decided to introduce",
+        "(i) reduction in mortality; (ii) prevention"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 9"
+      ]
+    },
+    {
+      "source_page": 32,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 2,
+      "printed_label": "5377",
+      "source_type": "digital",
+      "text_anchors": [
+        "for all symptomatic patients with HF,",
+        "HFrEF and HFpEF. Whereas spironolactone was"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 33,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 3,
+      "printed_label": "5378",
+      "source_type": "digital",
+      "text_anchors": [
+        "Both agents have shown favourable results",
+        "ARBs and beta-blockers for other CV"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 34,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 4,
+      "printed_label": "5379",
+      "source_type": "digital",
+      "text_anchors": [
+        "The trial therefore did not confirm",
+        "were randomized to digitoxin [starting 0.07"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 35,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 5,
+      "printed_label": "5380",
+      "source_type": "digital",
+      "text_anchors": [
+        "mecarbil, a cardiac myosin activator, reduced",
+        "patients with CKD are at the"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 36,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 6,
+      "printed_label": "5381",
+      "source_type": "digital",
+      "text_anchors": [
+        "in cardiac function and biomarkers after",
+        "will relapse after withdrawal of FMT."
+      ],
+      "visible_tables_and_figures": [
+        "Table 11"
+      ]
+    },
+    {
+      "source_page": 37,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 7,
+      "printed_label": "5382",
+      "source_type": "digital",
+      "text_anchors": [
+        "bis in die (twice daily); CR,",
+        "of FMT at the highest tolerated"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 5",
+        "Table 11 (continued)"
+      ]
+    },
+    {
+      "source_page": 38,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 8,
+      "printed_label": "5383",
+      "source_type": "digital",
+      "text_anchors": [
+        "for ICDs and CRT. Other implantable",
+        "when considering ICD implantation in patients"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 5 (continued)"
+      ]
+    },
+    {
+      "source_page": 39,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 9,
+      "printed_label": "5384",
+      "source_type": "digital",
+      "text_anchors": [
+        "3-month period after uptitration of FMT",
+        "(other than post-shock pacing) and does"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 6"
+      ]
+    },
+    {
+      "source_page": 40,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 10,
+      "printed_label": "5385",
+      "source_type": "digital",
+      "text_anchors": [
+        "by 20%. A reduction in all-cause",
+        "timing of CRT in relation to"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 10"
+      ]
+    },
+    {
+      "source_page": 41,
+      "part": "06_6. Management of chronic heart failure",
+      "part_page": 11,
+      "printed_label": "5386",
+      "source_type": "digital",
+      "text_anchors": [
+        "was observed in patients with CRT",
+        "ICDs, routine defibrillation testing of shock"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 7",
+        "Recommendation Table 7 (continued)"
+      ]
+    },
+    {
+      "source_page": 42,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 1,
+      "printed_label": "5387",
+      "source_type": "digital",
+      "text_anchors": [
+        "in 6-min walk distance and QoL",
+        "congestion and hypoperfusion are reported in"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 43,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 2,
+      "printed_label": "5388",
+      "source_type": "digital",
+      "text_anchors": [
+        "peripheral congestion may be present. Hypoperfusion",
+        "other organs (kidney, liver) usually determine"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 11"
+      ]
+    },
+    {
+      "source_page": 44,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 3,
+      "printed_label": "5389",
+      "source_type": "digital",
+      "text_anchors": [
+        "is needed. Onset can be gradual",
+        "or APO can experience quick transition"
+      ],
+      "visible_tables_and_figures": [
+        "Table 12",
+        "Table 13"
+      ]
+    },
+    {
+      "source_page": 45,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 4,
+      "printed_label": "5390",
+      "source_type": "digital",
+      "text_anchors": [
+        "primary objectives in phase 1 are",
+        "patient’s haemodynamic status and, once the"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 12"
+      ]
+    },
+    {
+      "source_page": 46,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 5,
+      "printed_label": "5391",
+      "source_type": "digital",
+      "text_anchors": [
+        "to start/optimize long-term FMT to alter",
+        "be enrolled in disease management and"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 13"
+      ]
+    },
+    {
+      "source_page": 47,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 6,
+      "printed_label": "5392",
+      "source_type": "digital",
+      "text_anchors": [
+        "intensive strategy of rapid initiation and",
+        "time; IVC, inferior vena cava; LUS,"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 8",
+        "Figure 14"
+      ]
+    },
+    {
+      "source_page": 48,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 7,
+      "printed_label": "5393",
+      "source_type": "digital",
+      "text_anchors": [
+        "Both ADVOR and CLOROTIC did not",
+        "patients with advanced HF who exhibit"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 49,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 8,
+      "printed_label": "5394",
+      "source_type": "digital",
+      "text_anchors": [
+        "considered furosemide 600 mg, although up",
+        "15 Management of decongestion. CKD, chronic"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 15"
+      ]
+    },
+    {
+      "source_page": 50,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 9,
+      "printed_label": "5395",
+      "source_type": "digital",
+      "text_anchors": [
+        "of refractory shock with epinephrine. Vasopressin",
+        "ischaemia, their use is not routinely"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 9"
+      ]
+    },
+    {
+      "source_page": 51,
+      "part": "07_7. Decompensated heart failure",
+      "part_page": 10,
+      "printed_label": "5396",
+      "source_type": "digital",
+      "text_anchors": [
+        "and consistently showed no survival benefit",
+        "CS. In the IABP shock trial,"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 9 (continued)"
+      ]
+    },
+    {
+      "source_page": 52,
+      "part": "08_8. Advanced heart failure",
+      "part_page": 1,
+      "printed_label": "5397",
+      "source_type": "digital",
+      "text_anchors": [
+        "In the Framingham population, 5.1%–7.7% of",
+        "vs placebo in a DHF population,"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 10",
+        "Table 14"
+      ]
+    },
+    {
+      "source_page": 53,
+      "part": "08_8. Advanced heart failure",
+      "part_page": 2,
+      "printed_label": "5398",
+      "source_type": "digital",
+      "text_anchors": [
+        "of care complexity, based on a",
+        "and evaluation of advanced heart failure"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 16",
+        "Table 15",
+        "Recommendation Table 11"
+      ]
+    },
+    {
+      "source_page": 54,
+      "part": "08_8. Advanced heart failure",
+      "part_page": 3,
+      "printed_label": "5399",
+      "source_type": "digital",
+      "text_anchors": [
+        "management of advanced heart failure (see",
+        "when the response to diuretic therapy"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 12",
+        "Recommendation Table 11 (continued)"
+      ]
+    },
+    {
+      "source_page": 55,
+      "part": "08_8. Advanced heart failure",
+      "part_page": 4,
+      "printed_label": "5400",
+      "source_type": "digital",
+      "text_anchors": [
+        "provide support until the patient’s trajectory",
+        "for LVAD or heart transplantation is"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 17"
+      ]
+    },
+    {
+      "source_page": 56,
+      "part": "08_8. Advanced heart failure",
+      "part_page": 5,
+      "printed_label": "5401",
+      "source_type": "digital",
+      "text_anchors": [
+        "2-year survival rates in patients receiving",
+        "an LVAD as destination therapy with"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 18"
+      ]
+    },
+    {
+      "source_page": 57,
+      "part": "08_8. Advanced heart failure",
+      "part_page": 6,
+      "printed_label": "5402",
+      "source_type": "digital",
+      "text_anchors": [
+        "causes of HF and is valuable",
+        "death with a previous type of"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 13",
+        "Table 16"
+      ]
+    },
+    {
+      "source_page": 58,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 1,
+      "printed_label": "5403",
+      "source_type": "digital",
+      "text_anchors": [
+        "treatments because these are no longer",
+        "factors for AF – e.g. hyperthyroidism,"
+      ],
+      "visible_tables_and_figures": [
+        "Table 17",
+        "Recommendation Table 14"
+      ]
+    },
+    {
+      "source_page": 59,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 2,
+      "printed_label": "5404",
+      "source_type": "digital",
+      "text_anchors": [
+        "although acute electrical cardioversion to restore",
+        "showed a significant association between heart"
+      ],
+      "visible_tables_and_figures": [
+        "Table 18",
+        "Recommendation Table 15"
+      ]
+    },
+    {
+      "source_page": 60,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 3,
+      "printed_label": "5405",
+      "source_type": "digital",
+      "text_anchors": [
+        "please refer to the 2022 ESC",
+        "nitrates can cause hypotension and should"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 15 (continued)"
+      ]
+    },
+    {
+      "source_page": 61,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 4,
+      "printed_label": "5406",
+      "source_type": "digital",
+      "text_anchors": [
+        "medical therapy to optimal medical therapy",
+        "chronic coronary syndromes, class of recommendation"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 19"
+      ]
+    },
+    {
+      "source_page": 62,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 5,
+      "printed_label": "5407",
+      "source_type": "digital",
+      "text_anchors": [
+        "all its limitations (mean age 60",
+        "detect residual HF or risk of"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 16"
+      ]
+    },
+    {
+      "source_page": 63,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 6,
+      "printed_label": "5408",
+      "source_type": "digital",
+      "text_anchors": [
+        "FMT and other GDIT (i.e. CRT)",
+        "edge-to-edge repair; NT-proBNP, N-terminal pro-B-type natriuretic"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 20",
+        "Table 19"
+      ]
+    },
+    {
+      "source_page": 64,
+      "part": "09_9. Cardiovascular comorbidities",
+      "part_page": 7,
+      "printed_label": "5409",
+      "source_type": "digital",
+      "text_anchors": [
+        "but without reduction of death or",
+        "asymptomatic hypotension should be accepted in"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 17"
+      ]
+    },
+    {
+      "source_page": 65,
+      "part": "10_10. Non-cardiovascular comorbidities",
+      "part_page": 1,
+      "printed_label": "5410",
+      "source_type": "digital",
+      "text_anchors": [
+        "in patients in sinus rhythm and",
+        "increase in blood volume is impaired,"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 18"
+      ]
+    },
+    {
+      "source_page": 66,
+      "part": "10_10. Non-cardiovascular comorbidities",
+      "part_page": 2,
+      "printed_label": "5411",
+      "source_type": "digital",
+      "text_anchors": [
+        "to a slower decline in kidney",
+        "FMT optimization, and it is often"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 67,
+      "part": "10_10. Non-cardiovascular comorbidities",
+      "part_page": 3,
+      "printed_label": "5412",
+      "source_type": "digital",
+      "text_anchors": [
+        "of ID—TSAT <20%—has been proposed, mainly",
+        "as of i.v. iron doses and"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 19"
+      ]
+    },
+    {
+      "source_page": 68,
+      "part": "10_10. Non-cardiovascular comorbidities",
+      "part_page": 4,
+      "printed_label": "5413",
+      "source_type": "digital",
+      "text_anchors": [
+        "breathing includes OSA, central sleep apnoea",
+        "state, related to, but independent of,"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 20",
+        "Recommendation Table 21"
+      ]
+    },
+    {
+      "source_page": 69,
+      "part": "11_11. Multidisciplinary team management, long-term follow-up, and patient care",
+      "part_page": 1,
+      "printed_label": "5414",
+      "source_type": "digital",
+      "text_anchors": [
+        "function is recommended in patients with",
+        "whether specialist or generalist, should be"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 22",
+        "Recommendation Table 23"
+      ]
+    },
+    {
+      "source_page": 70,
+      "part": "11_11. Multidisciplinary team management, long-term follow-up, and patient care",
+      "part_page": 2,
+      "printed_label": "5415",
+      "source_type": "digital",
+      "text_anchors": [
+        "21 Core members of the heart"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 21"
+      ]
+    },
+    {
+      "source_page": 71,
+      "part": "11_11. Multidisciplinary team management, long-term follow-up, and patient care",
+      "part_page": 3,
+      "printed_label": "5416",
+      "source_type": "digital",
+      "text_anchors": [
+        "time to HFH or all-cause death.",
+        "angina and other high-risk CV conditions"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 72,
+      "part": "11_11. Multidisciplinary team management, long-term follow-up, and patient care",
+      "part_page": 4,
+      "printed_label": "5417",
+      "source_type": "digital",
+      "text_anchors": [
+        "itself (generator and lead function), arrhythmias,",
+        "intervals of patients with a recent"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 24",
+        "Recommendation Table 25"
+      ]
+    },
+    {
+      "source_page": 73,
+      "part": "11_11. Multidisciplinary team management, long-term follow-up, and patient care",
+      "part_page": 5,
+      "printed_label": "5418",
+      "source_type": "digital",
+      "text_anchors": [
+        "liver, kidney, and thyroid function). What",
+        "of patients with HF in an"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 22"
+      ]
+    },
+    {
+      "source_page": 74,
+      "part": "12_12. Specific conditions",
+      "part_page": 1,
+      "printed_label": "5419",
+      "source_type": "digital",
+      "text_anchors": [
+        "in people with advanced HF to",
+        "increased LV wall thickness in the"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 26",
+        "Recommendation Table 27",
+        "Recommendation Table 27 (continued)"
+      ]
+    },
+    {
+      "source_page": 75,
+      "part": "12_12. Specific conditions",
+      "part_page": 2,
+      "printed_label": "5420",
+      "source_type": "digital",
+      "text_anchors": [
+        "mortality, in patients with either wild-type",
+        "the management of ATTR-CA in the"
+      ],
+      "visible_tables_and_figures": [
+        "Table 20"
+      ]
+    },
+    {
+      "source_page": 76,
+      "part": "12_12. Specific conditions",
+      "part_page": 3,
+      "printed_label": "5421",
+      "source_type": "digital",
+      "text_anchors": [
+        "AL-CA, immunoglobulin light chain cardiac amyloidosis;",
+        "left ventricular hypertrophy; PYP, pyrophosphate; SPECT,"
+      ],
+      "visible_tables_and_figures": [
+        "Figure 23"
+      ]
+    },
+    {
+      "source_page": 77,
+      "part": "13_13. Key messages",
+      "part_page": 1,
+      "printed_label": "5422",
+      "source_type": "digital",
+      "text_anchors": [
+        "represents a major contributor to morbidity",
+        "support. High-risk patients have a high"
+      ],
+      "visible_tables_and_figures": [
+        "Recommendation Table 28"
+      ]
+    },
+    {
+      "source_page": 78,
+      "part": "14_14. Gaps in evidence",
+      "part_page": 1,
+      "printed_label": "5423",
+      "source_type": "digital",
+      "text_anchors": [
+        "Lifestyle interventions, exercise, diet, and patient",
+        "proposed by the Second Universal Definition"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 79,
+      "part": "14_14. Gaps in evidence",
+      "part_page": 2,
+      "printed_label": "5424",
+      "source_type": "digital",
+      "text_anchors": [
+        "advanced HF who no longer tolerate",
+        "Evidence on medical therapy with prognostic"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 80,
+      "part": "17_17. Author information",
+      "part_page": 1,
+      "printed_label": "5425",
+      "source_type": "digital",
+      "text_anchors": [
+        "Evidence for the combined use of",
+        "and University of Medicine Carol Davila,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 81,
+      "part": "19_19. References",
+      "part_page": 1,
+      "printed_label": "5426",
+      "source_type": "digital",
+      "text_anchors": [
+        "of Cardiology, Vassil Traykov; Croatia: Croatian",
+        "Society of Cardiology, Susana Dias da"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 82,
+      "part": "19_19. References",
+      "part_page": 2,
+      "printed_label": "5427",
+      "source_type": "digital",
+      "text_anchors": [
+        "Lindmark K, Boman K, Stalhammar J,",
+        "and future directions. Cardiovasc Res 2023;118:3403–15."
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 83,
+      "part": "19_19. References",
+      "part_page": 3,
+      "printed_label": "5428",
+      "source_type": "digital",
+      "text_anchors": [
+        "Group SR, Wright JT Jr, Williamson",
+        "study for the Global Burden of"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 84,
+      "part": "19_19. References",
+      "part_page": 4,
+      "printed_label": "5429",
+      "source_type": "digital",
+      "text_anchors": [
+        "Meta-Analysis Cardio-Renal Trialists’ Consortium. Impact of",
+        "Ding N, Shah AM, Blaha MJ,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 85,
+      "part": "19_19. References",
+      "part_page": 5,
+      "printed_label": "5430",
+      "source_type": "digital",
+      "text_anchors": [
+        "Andersson C, Schou M, Schwartz B,",
+        "Shetty NS, Patel N, Gaonkar M,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 86,
+      "part": "19_19. References",
+      "part_page": 6,
+      "printed_label": "5431",
+      "source_type": "digital",
+      "text_anchors": [
+        "Felker GM, Thompson RE, Hare JM,",
+        "T2-star (T2*) magnetic resonance for the"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 87,
+      "part": "19_19. References",
+      "part_page": 7,
+      "printed_label": "5432",
+      "source_type": "digital",
+      "text_anchors": [
+        "of cardiac amyloidosis: a systematic review",
+        "a network meta-analysis. Eur J Heart"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 88,
+      "part": "19_19. References",
+      "part_page": 8,
+      "printed_label": "5433",
+      "source_type": "digital",
+      "text_anchors": [
+        "of kidney function: insights from the",
+        "and renal outcomes with empagliflozin in"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 89,
+      "part": "19_19. References",
+      "part_page": 9,
+      "printed_label": "5434",
+      "source_type": "digital",
+      "text_anchors": [
+        "trial. Eur J Heart Fail 2015;17:1050–6.",
+        "Desai AS, Vardeny O, Claggett B,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 90,
+      "part": "19_19. References",
+      "part_page": 10,
+      "printed_label": "5435",
+      "source_type": "digital",
+      "text_anchors": [
+        "a retrospective analysis of the Rivaroxaban",
+        "al. Semaglutide in patients with obesity-related"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 91,
+      "part": "19_19. References",
+      "part_page": 11,
+      "printed_label": "5436",
+      "source_type": "digital",
+      "text_anchors": [
+        "Moss AJ, Zareba W, Hall WJ,",
+        "Olgin JE, Pletcher MJ, Vittinghoff E,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 92,
+      "part": "19_19. References",
+      "part_page": 12,
+      "printed_label": "5437",
+      "source_type": "digital",
+      "text_anchors": [
+        "REplacement (INSURE) trial—a prospective multicentre study.",
+        "in advanced chronic heart failure. N"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 93,
+      "part": "19_19. References",
+      "part_page": 13,
+      "printed_label": "5438",
+      "source_type": "digital",
+      "text_anchors": [
+        "Merkely B, Hatala R, Wranicz JK,",
+        "Zile MR, Lindenfeld J, Weaver FA,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 94,
+      "part": "19_19. References",
+      "part_page": 14,
+      "printed_label": "5439",
+      "source_type": "digital",
+      "text_anchors": [
+        "Tromp J, Bamadhaj S, Cleland JGF,",
+        "Chioncel O, Parissis J, Mebazaa A,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 95,
+      "part": "19_19. References",
+      "part_page": 15,
+      "printed_label": "5440",
+      "source_type": "digital",
+      "text_anchors": [
+        "van Diepen S, Katz JN, Albert",
+        "al. The SGLT2 inhibitor empagliflozin in"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 96,
+      "part": "19_19. References",
+      "part_page": 16,
+      "printed_label": "5441",
+      "source_type": "digital",
+      "text_anchors": [
+        "hospitalization across diuretic resistance strata: a",
+        "short-term active mechanical support devices in"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 97,
+      "part": "19_19. References",
+      "part_page": 17,
+      "printed_label": "5442",
+      "source_type": "digital",
+      "text_anchors": [
+        "Pagnesi M, Lombardi CM, Chiarito M,",
+        "results from the PCHF-VAD registry. ESC"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 98,
+      "part": "19_19. References",
+      "part_page": 18,
+      "printed_label": "5443",
+      "source_type": "digital",
+      "text_anchors": [
+        "et al. Long-term use of a",
+        "systematic review and meta-analysis. Ann Cardiothorac"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 99,
+      "part": "19_19. References",
+      "part_page": 19,
+      "printed_label": "5444",
+      "source_type": "digital",
+      "text_anchors": [
+        "mid-range, and reduced ejection fraction. JACC",
+        "with atrial fibrillation in the setting"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 100,
+      "part": "19_19. References",
+      "part_page": 20,
+      "printed_label": "5445",
+      "source_type": "digital",
+      "text_anchors": [
+        "Khand AU, Rankin AC, Martin W,",
+        "heart failure. Am J Cardiol 2012;110:607–13."
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 101,
+      "part": "19_19. References",
+      "part_page": 21,
+      "printed_label": "5446",
+      "source_type": "digital",
+      "text_anchors": [
+        "Hasdemir C, Ulucan C, Yavuzgil O,",
+        "cardiomyopathy: long-term survival. Eur Heart J"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 102,
+      "part": "19_19. References",
+      "part_page": 22,
+      "printed_label": "5447",
+      "source_type": "digital",
+      "text_anchors": [
+        "Spertus JA, Jones PG, Maron DJ,",
+        "Ueyama H, Kuno T, Harrington M,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 103,
+      "part": "19_19. References",
+      "part_page": 23,
+      "printed_label": "5448",
+      "source_type": "digital",
+      "text_anchors": [
+        "failure due to reduced versus preserved",
+        "Bruguera J, et al. Heart failure"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 104,
+      "part": "19_19. References",
+      "part_page": 24,
+      "printed_label": "5449",
+      "source_type": "digital",
+      "text_anchors": [
+        "and Training of the Heart Failure",
+        "Jorsal A, Kistorp C, Holmager P,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 105,
+      "part": "19_19. References",
+      "part_page": 25,
+      "printed_label": "5450",
+      "source_type": "digital",
+      "text_anchors": [
+        "the Swedish Heart Failure Registry and",
+        "Anker SD, Comin-Colet J, Filippatos G,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 106,
+      "part": "19_19. References",
+      "part_page": 26,
+      "printed_label": "5451",
+      "source_type": "digital",
+      "text_anchors": [
+        "Salah HM, Savarese G, Rosano GMC,",
+        "disease: the challenges facing physicians and"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 107,
+      "part": "19_19. References",
+      "part_page": 27,
+      "printed_label": "5452",
+      "source_type": "digital",
+      "text_anchors": [
+        "Somech J, Joshi A, Mancini R,",
+        "stimulation. Searching for evidence from a"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 108,
+      "part": "19_19. References",
+      "part_page": 28,
+      "printed_label": "5453",
+      "source_type": "digital",
+      "text_anchors": [
+        "Herrmann JJ, Brunner-La Rocca HP, Baltussen",
+        "Stolfo D, Lund LH, Benson L,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 109,
+      "part": "19_19. References",
+      "part_page": 29,
+      "printed_label": "5454",
+      "source_type": "digital",
+      "text_anchors": [
+        "clinics. Int J Clin Pharm 2025;47:8–14.",
+        "individual participant meta-analysis. J Am Coll"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 110,
+      "part": "19_19. References",
+      "part_page": 30,
+      "printed_label": "5455",
+      "source_type": "digital",
+      "text_anchors": [
+        "Braga MAP, et al. Long-term impact",
+        "artery pressure-guided management on outcomes of"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 111,
+      "part": "19_19. References",
+      "part_page": 31,
+      "printed_label": "5456",
+      "source_type": "digital",
+      "text_anchors": [
+        "R, et al. Improving communication in",
+        "van der Zande JA, Ramlakhan KP,"
+      ],
+      "visible_tables_and_figures": []
+    },
+    {
+      "source_page": 112,
+      "part": "19_19. References",
+      "part_page": 32,
+      "printed_label": "5457",
+      "source_type": "digital",
+      "text_anchors": [
+        "of myocarditis: part 1: a systematic",
+        "of relapse, death or heart transplantation"
+      ],
+      "visible_tables_and_figures": []
+    }
+  ],
+  "reading_order": [
+    {
+      "id": "p16-two-column",
+      "source_page": 16,
+      "anchors": [
+        "currently 2–13 per 1000 person-years in",
+        "diagnosed with HF in an outpatient",
+        "trajectories, as many patients with LVEF"
+      ]
+    },
+    {
+      "id": "p19-two-column",
+      "source_page": 19,
+      "anchors": [
+        "2 diabetes over the past decades",
+        "fit the European population. The ESC",
+        "general CV health are outlined in"
+      ]
+    },
+    {
+      "id": "p21-two-column",
+      "source_page": 21,
+      "anchors": [
+        "The evidence behind these recommendations are",
+        "of HF in patients with valvular",
+        "failing heart causes a clinical syndrome"
+      ]
+    },
+    {
+      "id": "p22-two-column",
+      "source_page": 22,
+      "anchors": [
+        "(NT-proBNP) is the most widely used",
+        "acute and chronic heart failure recommended",
+        "HFpEF, natriuretic peptide interpretation may be"
+      ]
+    },
+    {
+      "id": "p25-two-column",
+      "source_page": 25,
+      "anchors": [
+        "assessment is important, as it may",
+        "signs (Table 10). Thus, invasive testing",
+        "and some causes of HF are"
+      ]
+    },
+    {
+      "id": "p32-two-column",
+      "source_page": 32,
+      "anchors": [
+        "SGLT2-Is dapagliflozin and empagliflozin have been",
+        "with different affinity and distribution in",
+        "prescribed higher doses of loop diuretics."
+      ]
+    },
+    {
+      "id": "p33-two-column",
+      "source_page": 33,
+      "anchors": [
+        "risk of HFH, and reduce symptoms",
+        "shown to reduce mortality and morbidity",
+        "with ACE-Is or ARNIs is indicated,"
+      ]
+    },
+    {
+      "id": "p34-two-column",
+      "source_page": 34,
+      "anchors": [
+        "uptitrated to the highest tolerated dose.",
+        "which may explain why HFH were",
+        "dinitrate may be considered in symptomatic"
+      ]
+    },
+    {
+      "id": "p35-two-column",
+      "source_page": 35,
+      "anchors": [
+        "and uptitrated to target (Table 11)",
+        "and LVEF, including natriuretic peptides and",
+        "are numerous potential causes of HFpEF"
+      ]
+    },
+    {
+      "id": "p42-two-column",
+      "source_page": 42,
+      "anchors": [
+        "has been hypothesized that an interatrial",
+        "during HF admission; 20%–30% at 1",
+        "is a high clinical suspicion of"
+      ]
+    },
+    {
+      "id": "p48-two-column",
+      "source_page": 48,
+      "anchors": [
+        "used with caution in patients with",
+        "decongestion in DHF. In the ADVOR",
+        "new formulations of diuretics (e.g. subcutaneous)"
+      ]
+    },
+    {
+      "id": "p54-two-column",
+      "source_page": 54,
+      "anchors": [
+        "effort should be made to reach",
+        "the relief of symptoms in patients",
+        "management of advanced heart failure (see"
+      ]
+    },
+    {
+      "id": "p59-two-column",
+      "source_page": 59,
+      "anchors": [
+        "is ongoing debate regarding the optimal",
+        "and poor rate control are associated",
+        "and improving QoL in patients with"
+      ]
+    },
+    {
+      "id": "p62-two-column",
+      "source_page": 62,
+      "anchors": [
+        "all its limitations (mean age 60",
+        "by 28% in the treatment arm",
+        "chambers rather than the valvular apparatus."
+      ]
+    },
+    {
+      "id": "p65-two-column",
+      "source_page": 65,
+      "anchors": [
+        "of blood pressure, heart rate, and",
+        "have a significant impact on body",
+        "associated with weight loss and a"
+      ]
+    },
+    {
+      "id": "p66-two-column",
+      "source_page": 66,
+      "anchors": [
+        "has no dedicated CV outcome trials",
+        "severe CKD as these patients were",
+        "in patients with HFpEF, semaglutide and"
+      ]
+    },
+    {
+      "id": "p68-two-column",
+      "source_page": 68,
+      "anchors": [
+        "mixed disease. SDB negatively impacts disease",
+        "was found to be safe and",
+        "antidepressants should be avoided for the"
+      ]
+    },
+    {
+      "id": "p71-two-column",
+      "source_page": 71,
+      "anchors": [
+        "time to HFH or all-cause death.",
+        "health and social care team to",
+        "LVADs and yielded significantly improved health"
+      ]
+    },
+    {
+      "id": "p74-two-column",
+      "source_page": 74,
+      "anchors": [
+        "in people with advanced HF to",
+        "Guidelines for the management of cardiovascular",
+        "amyloidosis should be suspected in patients"
+      ]
+    },
+    {
+      "id": "p78-two-column",
+      "source_page": 78,
+      "anchors": [
+        "CRT-P or CRT-D is recommended in",
+        "Team, is recommended in patient with",
+        "Remote haemodynamic monitoring of PA pressure"
+      ]
+    },
+    {
+      "id": "p79-two-column",
+      "source_page": 79,
+      "anchors": [
+        "biopsy, and whether a biopsy would",
+        "have an impact on patients’ clinical",
+        "options for patients with AF-associated HF,"
+      ]
+    },
+    {
+      "id": "p85-two-column",
+      "source_page": 85,
+      "anchors": [
+        "Arbelo E, Protonotarios A, Gimeno JR,",
+        "Dargie HJ. Effect of carvedilol on",
+        "in primary care: individual patient data"
+      ]
+    },
+    {
+      "id": "p95-two-column",
+      "source_page": 95,
+      "anchors": [
+        "shock: a document of the Acute",
+        "for acute heart failure: the STRONG-HF",
+        "Emmens JE, Ter Maaten JM, Matsue"
+      ]
+    },
+    {
+      "id": "p105-two-column",
+      "source_page": 105,
+      "anchors": [
+        "failure increases the risk of adverse",
+        "preserved ejection fraction and obesity: a",
+        "of America. J Card Fail 2023;29:1059–77."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "t5-p11",
+      "source_page": 11,
+      "label": "Table 5 New recommendations",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Prevention of heart failure—Section 4",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Counselling on healthy lifestyle choices including",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "A GLP-1 RA should be considered",
+          "values": [
+            "IIa",
+            "A"
+          ]
+        },
+        {
+          "label": "An ACE-I or ARB (if intolerant",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "A beta-blocker is recommended in patients",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Eplerenone is recommended in patients after",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Diagnosis of chronic heart failure—Section 5",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Initial diagnostic testing with serum and",
+          "values": [
+            "I",
+            "B"
+          ]
+        },
+        {
+          "label": "Genetic testing is recommended in patients",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "18F-FDG-PET scanning should be considered for",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Review of the proportion of RV",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Electrical cardioversion as a diagnostic tool",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Management of chronic heart failure—Section 6",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Uptitration of FMT at least every",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Continuation of FMT at the highest",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Gradual discontinuation of FMT under frequent",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "ACE-I/ARB/ARNI may be considered in patients",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Initiation of FMT and planning for",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t5-p12",
+      "source_page": 12,
+      "label": "Table 5 New recommendations",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "Decompensated heart failure—Section 7",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Urinary",
+          "values": [
+            "IIb",
+            "B1"
+          ]
+        },
+        {
+          "label": "In-hospital initiation of SGLT2-I is recommended",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "A multidisciplinary Shock Team is recommended",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Temporary MCS with a microaxial flow",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Temporary MCS should be considered in",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Temporary MCS is not recommended in",
+          "values": [
+            "III",
+            "B1"
+          ]
+        },
+        {
+          "label": "Advanced heart failure—Section 8",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Early consultation with an advanced HF",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Downtitration or discontinuation of beta-blockers or",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Histopathological examination of explanted heart tissue",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Cardiovascular comorbidities—Section 9",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Atrioventricular node ablation combined with CRT",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Intravenous amiodarone or digoxin may be",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Non-cardiovascular comorbidities—Section 10",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Semaglutide or tirzepatide should be considered",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Bariatric surgery may be considered in",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Adaptive servo-ventilation may be considered in",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Assessment of anxiety, depression and frailty",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Multidisciplinary management of heart failure—Section 11",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Personalized exercise training, in the context",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Personalized exercise training outside exercise-based cardiac",
+          "values": [
+            "I",
+            "B2"
+          ]
+        },
+        {
+          "label": "Cardiac rehabilitation is recommended in patients",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Cardiac rehabilitation should be considered in",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Proactive discussion regarding HF trajectory, goals",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Access to an integrated HF palliative",
+          "values": [
+            "I",
+            "B2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t5-p13",
+      "source_page": 13,
+      "label": "Table 5 New recommendations",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "Specific conditions—Section 12",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Pre-conception care and counselling is recommended",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "In pregnant women with HFrEF, it",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "ACE-Is, ARBs, ARNIs, MRAs, ivabradine, and",
+          "values": [
+            "III",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t6-p13",
+      "source_page": 13,
+      "label": "Table 6 Revised recommendations",
+      "column_headers": [
+        "Recommendations in 2021 version",
+        "Class",
+        "Level",
+        "Recommendations in 2026 version",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Prevention of heart failure—Section 4",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Treatment of hypertension is recommended to",
+          "values": [
+            "I",
+            "A",
+            null,
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Diagnosis of chronic heart failure—Section 5",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "CMR is recommended for the assessment",
+          "values": [
+            "I",
+            "C",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "CMR is recommended for the characterization",
+          "values": [
+            "I",
+            "C",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "CMR with LGE should be considered",
+          "values": [
+            "IIa",
+            "C",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Invasive coronary angiography is recommended in",
+          "values": [
+            "I",
+            "B",
+            null,
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Invasive coronary angiography may be considered",
+          "values": [
+            "IIb",
+            "B",
+            null,
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Management of chronic heart failure—Section 6",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "An MRA is recommended for patients",
+          "values": [
+            "I",
+            "A",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "An MRA may be considered for",
+          "values": [
+            "IIb",
+            "C",
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t6-p14",
+      "source_page": 14,
+      "label": "Table 6 Revised recommendations",
+      "column_headers": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "Digoxin may be considered in patients",
+          "values": [
+            "IIb",
+            "B",
+            null,
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Vericiguat may be considered in patients",
+          "values": [
+            "IIb",
+            "B",
+            null,
+            "IIb",
+            "B1"
+          ]
+        },
+        {
+          "label": "CRT rather than RV pacing is",
+          "values": [
+            "I",
+            "A",
+            null,
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Decompensated heart failure—Section 7",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Combination of a loop diuretic with",
+          "values": [
+            "IIa",
+            "B",
+            null,
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "IABP is not routinely recommended in",
+          "values": [
+            "III",
+            "B",
+            null,
+            "III",
+            "B1"
+          ]
+        },
+        {
+          "label": "Short-term MCS should be considered in",
+          "values": [
+            "IIa",
+            "C",
+            null,
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Advanced heart failure—Section 8",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Continuous inotropes and/or vasopressors may be",
+          "values": [
+            "IIb",
+            "C",
+            null,
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Long-term MCS should be considered in patients with advanced HFrEF despite",
+          "values": [
+            "IIa",
+            "A",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Long-term MCS should be considered in patients with advanced HFrEF refractory",
+          "values": [
+            "IIa",
+            "B",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Cardiovascular comorbidities—Section 9",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Beta-blockers should be considered for short-",
+          "values": [
+            "IIa",
+            "B",
+            null,
+            "I",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t6-p15",
+      "source_page": 15,
+      "label": "Table 6 Revised recommendations",
+      "column_headers": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "In cases of a clear association",
+          "values": [
+            "IIa",
+            "B",
+            null,
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Coronary revascularization should be considered to",
+          "values": [
+            "IIa",
+            "C",
+            null,
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Aortic valve intervention, TAVI or SAVR",
+          "values": [
+            "I",
+            "B",
+            null,
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Percutaneous edge-to-edge mitral valve repair should",
+          "values": [
+            "IIa",
+            "B",
+            null,
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Multidisciplinary management—Section 11",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Monitoring of pulmonary artery pressure using",
+          "values": [
+            "IIb",
+            "B",
+            null,
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Specific conditions—Section 12",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Tafamidis is recommended in patients with genetic",
+          "values": [
+            "I",
+            "B",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Tafamidis is recommended in patients with wtTTR-CA",
+          "values": [
+            "I",
+            "B",
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt1-p19",
+      "source_page": 19,
+      "label": "Recommendation Table 1 — Recommendations for prevention of heart failure (see Evidence Tables 1–15)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Strict blood pressure control (systolic blood",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "An SGLT2-I is recommended in patients with T2DM at",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "An SGLT2-I is recommended in patients with T2DM and",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Finerenone is recommended in patients with",
+          "values": [
+            "I",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt1-p20",
+      "source_page": 20,
+      "label": "Recommendation Table 1 — Recommendations for prevention of heart failure (see Evidence Tables 1–15)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "Counselling on healthy lifestyle choices including",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Treatment with a statin should be",
+          "values": [
+            "IIa",
+            "A"
+          ]
+        },
+        {
+          "label": "A GLP-1 RA should be considered",
+          "values": [
+            "IIa",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt2-p21",
+      "source_page": 21,
+      "label": "Recommendation Table 2 — Recommendations for stage B heart failure and left ventricular dysfunction (see Evidence Table 16)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "An ACE-I or ARB (if intolerant",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "A beta-blocker is recommended in patients",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Eplerenone is recommended in patients with",
+          "values": [
+            "I",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt3-p24",
+      "source_page": 24,
+      "label": "Recommendation Table 3 — Recommendations for diagnostic investigations in all patients with suspected heart failure (see Evidence Tables 17–19)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "In patients with suspected HF, the",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Natriuretic peptide measurement is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "A 12-lead ECG is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Chest radiography (X-ray) is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Transthoracic echocardiogram is recommended in patients",
+          "values": [
+            "I",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt4-p30",
+      "source_page": 30,
+      "label": "Recommendation Table 4 — Recommendations for specialized diagnostic investigations in patients with established heart failure to detect reversible/treatable causes of heart failure (see Evidence Tables 20–28)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Investigations for underlying aetiology in patients with HFpEF or HFrEF",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Contrast-enhanced CMR is recommended in patients",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Initial diagnostic testing with serum and",
+          "values": [
+            "I",
+            "B"
+          ]
+        },
+        {
+          "label": "Genetic testing is recommended in patients",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Invasive coronary angiography is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "18F-FDG-PET scanning should be considered for",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Endomyocardial biopsy should be considered to",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "should be considered in patients where",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "may be considered in selected patients",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Investigations for patients with HFrEF",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Invasive coronary angiography should be considered",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "CTCA should be considered in patients",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Review of the proportion of RV",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Electrical cardioversion as a diagnostic tool",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt5-p37",
+      "source_page": 37,
+      "label": "Recommendation Table 5 — Recommendations for pharmacological management of chronic heart failure (see Evidence Tables 29–41)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "All patients with HF, independent of LVEF",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "An SGLT2-I (dapagliflozin or empagliflozin) is",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "An MRA (sMRA for HFrEF and",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Dynamic individualized dosing of loop diuretics",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Uptitration of FMT at least every",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Continuation of FMT at the highest",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "HFrEF",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "A beta-blocker is recommended in stable",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "An ACE-I or ARNI is recommended",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Switching from an ACE-I or ARB",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "An ARB is recommended in patients",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "A cardiac glycoside (digoxin or digitoxin)",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt5-p38",
+      "source_page": 38,
+      "label": "Recommendation Table 5 — Recommendations for pharmacological management of chronic heart failure (see Evidence Tables 29–41)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "Ivabradine should be considered for patients",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Ivabradine should be considered in patients",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Hydralazine and isosorbide dinitrate should be",
+          "values": [
+            "IIa",
+            "B2"
+          ]
+        },
+        {
+          "label": "Hydralazine and isosorbide dinitrate may be",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Vericiguat may be considered in patients",
+          "values": [
+            "IIb",
+            "B1"
+          ]
+        },
+        {
+          "label": "Gradual discontinuation of FMT under frequent",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "HFpEF",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "ACE-I/ARB/ARNI may be considered in patients",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt6-p39",
+      "source_page": 39,
+      "label": "Recommendation Table 6 — Recommendations for implantable cardioverter-defibrillator implantation (see Evidence Tables 42–48)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "An ICD is recommended in patients who",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "An ICD is recommended in patients with",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "An ICD should be considered in",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Prior to generator replacement for CIEDs",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "A wearable cardioverter-defibrillator may be considered",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "ICD implantation for primary prevention is",
+          "values": [
+            "III",
+            "B1"
+          ]
+        },
+        {
+          "label": "ICD implantation is not recommended in",
+          "values": [
+            "III",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt7-p41",
+      "source_page": 41,
+      "label": "Recommendation Table 7 — Recommendations for cardiac resynchronization therapy implantation (see Evidence Tables 49–58)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "CRT is recommended in patients with",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "An upgrade to CRT should be",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "CRT, rather than RV pacing, should",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "CRT should be considered in patients with symptomatic HFrEF, LVEF ≤35%, despite optimal FMT, who are in SR with non-LBBB",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "CRT should be considered in patients with symptomatic HFrEF, LVEF ≤35%, despite optimal FMT, who are in SR with LBBB",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt7-p41-right",
+      "source_page": 41,
+      "label": "Recommendation Table 7 — Recommendations for cardiac resynchronization therapy implantation (see Evidence Tables 49–58)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "CRT may be considered in patients",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Initiation of FMT and planning for",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "CRT is not recommended in patients",
+          "values": [
+            "III",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt8-p47",
+      "source_page": 47,
+      "label": "Recommendation Table 8 — Recommendations for pre-discharge and early post-discharge follow-up of patients hospitalized for decompensated heart failure (see Evidence Tables 59–67)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Careful",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "An intensive strategy of rapid initiation",
+          "values": [
+            "I",
+            "B2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt9-p50",
+      "source_page": 50,
+      "label": "Recommendation Table 9 — Recommendations for the immediate and intermediate treatment of decompensated heart failure (see Evidence Tables 59–67)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Oxygen and ventilatory support",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Oxygen is recommended in patients with",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Intubation is recommended in patients with",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Non-invasive positive pressure ventilation should be",
+          "values": [
+            "IIa",
+            "B2"
+          ]
+        },
+        {
+          "label": "Diuretics",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Intravenous loop diuretics are recommended for",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "The addition of short-term intravenous acetazolamide",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Urinary",
+          "values": [
+            "IIb",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt9-p51",
+      "source_page": 51,
+      "label": "Recommendation Table 9 — Recommendations for the immediate and intermediate treatment of decompensated heart failure (see Evidence Tables 59–67)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "SGLT2-I",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "In-hospital initiation of SGLT2-I is recommended",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Vasodilators",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Intravenous vasodilators may be considered as",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Inotropic agents",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Inotropic agents may be considered in",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Vasopressors",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Vasopressors, preferably norepinephrine, may be considered",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Opiates",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Routine use of opiates is not",
+          "values": [
+            "III",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt10-p52",
+      "source_page": 52,
+      "label": "Recommendation Table 10 — Recommendations for the use of temporary mechanical circulatory support in patients with cardiogenic shock (see Evidence Tables 68 and 69)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "A multidisciplinary Shock Team is recommended",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Cardiogenic shock caused by acute MI",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Temporary MCS with a microaxial flow",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Temporary MCS is not recommended in",
+          "values": [
+            "III",
+            "B1"
+          ]
+        },
+        {
+          "label": "IABP is not recommended in unselected",
+          "values": [
+            "III",
+            "B1"
+          ]
+        },
+        {
+          "label": "MI-related mechanical complications",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "should be considered in patients with",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Advanced HF cardiogenic shock",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Temporary MCS should be considered in",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt11-p53",
+      "source_page": 53,
+      "label": "Recommendation Table 11 — Recommendations for diagnosis and evaluation of advanced heart failure (see Evidence Tables 70 and 71)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Early consultation with an advanced HF",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Cardiopulmonary exercise testing is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt11-p54",
+      "source_page": 54,
+      "label": "Recommendation Table 11 — Recommendations for diagnosis and evaluation of advanced heart failure (see Evidence Tables 70 and 71)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "Right heart catheterization is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt12-p54",
+      "source_page": 54,
+      "label": "Recommendation Table 12 — Recommendations for medical management of advanced heart failure (see Evidence Tables 72 and 73)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Down-titration or discontinuation of beta-blockers or",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Continuous inotropes should be considered in",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Kidney replacement therapy should be considered",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Ultrafiltration may be considered in patients",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt13-p57",
+      "source_page": 57,
+      "label": "Recommendation Table 13 — Recommendations for durable mechanical circulatory support in advanced heart failure (see Evidence Table 74)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Durable MCS (LVAD) is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Histopathological examination of explanted heart tissue",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt14-p58",
+      "source_page": 58,
+      "label": "Recommendation Table 14 — Recommendations for heart transplantation (see Evidence Tables 75 and 76)",
+      "column_headers": [
+        "Recommendation",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Heart transplantation is recommended in",
+          "values": [
+            "I",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt15-p59",
+      "source_page": 59,
+      "label": "Recommendation Table 15 — Recommendations for management of atrial fibrillation in patients with heart failure (see Evidence Tables 77–81)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Recommendations for anticoagulation",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Oral anticoagulation is recommended in patients",
+          "values": [
+            "I",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt15-p60",
+      "source_page": 60,
+      "label": "Recommendation Table 15 — Recommendations for management of atrial fibrillation in patients with heart failure (see Evidence Tables 77–81)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "DOACs are recommended in preference to",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Rate control",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Beta-blockers are recommended in stable patients",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Digoxin should be considered in stable",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "Atrioventricular node ablation combined with CRT",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Intravenous amiodarone or digoxin may be",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Cardioversion",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Urgent cardioversion is recommended in the",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Atrial fibrillation catheter ablation",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Catheter ablation for AF should be",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt16-p62",
+      "source_page": 62,
+      "label": "Recommendation Table 16 — Recommendations for revascularization in chronic coronary syndrome in patients with heart failure (see Evidence Table 82)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Revascularization for symptom improvement (HFpEF and HFrEF)",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Coronary revascularization is recommended in patients",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "Revascularization for outcome improvement (HFrEF)",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "If revascularization is planned after assessment",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt17-p64",
+      "source_page": 64,
+      "label": "Recommendation Table 17 — Recommendations for valvular heart disease in patients with heart failure (see Evidence Tables 83 and 84)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Aortic stenosis",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Aortic valve intervention, SAVR or TAVI",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Secondary mitral regurgitation",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Mitral transcatheter edge-to-edge repair is recommended",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Mitral transcatheter edge-to-edge repair may be",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt18-p65",
+      "source_page": 65,
+      "label": "Recommendation Table 18 — Recommendations for obesity in patients with heart failure (see Evidence Tables 85 and 86)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Semaglutide or tirzepatide should be considered",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Bariatric surgery may be considered in",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt19-p67",
+      "source_page": 67,
+      "label": "Recommendation Table 19 — Recommendations for iron deficiency in patients with heart failure (see Evidence Tables 87 and 88)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Intravenous iron supplementation is recommended in",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Intravenous iron supplementation should be considered",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt20-p68",
+      "source_page": 68,
+      "label": "Recommendation Table 20 — Recommendations for lung disease and sleep-disordered breathing (see Evidence Table 89)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Adaptive servo-ventilation may be considered in",
+          "values": [
+            "IIb",
+            "C"
+          ]
+        },
+        {
+          "label": "Adaptive servo-ventilation is not recommended in",
+          "values": [
+            "III",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt21-p68",
+      "source_page": 68,
+      "label": "Recommendation Table 21 — Recommendations for anxiety, depression, and frailty (see Evidence Tables 90 and 91)",
+      "column_headers": [
+        "Recommendation",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Assessment of anxiety, depression and frailty",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt22-p69",
+      "source_page": 69,
+      "label": "Recommendation Table 22 — Recommendations for other non-cardiovascular comorbidities (see Evidence Tables 92 and 93)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Influenza and pneumococcal vaccination should be",
+          "values": [
+            "IIa",
+            "C"
+          ]
+        },
+        {
+          "label": "NSAIDs and COX-2 inhibitors are not",
+          "values": [
+            "III",
+            "B2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt23-p69",
+      "source_page": 69,
+      "label": "Recommendation Table 23 — Recommendations for the multidisciplinary management of heart failure (see Evidence Tables 94–96)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "A multidisciplinary HF management programme is",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "HF education and self-management strategies in",
+          "values": [
+            "I",
+            "A"
+          ]
+        },
+        {
+          "label": "Multidisciplinary interventions to improve adherence, including",
+          "values": [
+            "I",
+            "B2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt24-p72",
+      "source_page": 72,
+      "label": "Recommendation Table 24 — Recommendations for exercise training and cardiac rehabilitation (see Evidence Tables 97–99)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Personalized exercise training, in the context",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Personalized exercise training outside exercise-based cardiac",
+          "values": [
+            "I",
+            "B2"
+          ]
+        },
+        {
+          "label": "is recommended in patients with an",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "should be considered in patients with",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt25-p72",
+      "source_page": 72,
+      "label": "Recommendation Table 25 — Recommendations for invasive and non-invasive telemonitoring (see Evidence Table 100)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Remote haemodynamic monitoring of PA pressure",
+          "values": [
+            "IIa",
+            "B1"
+          ]
+        },
+        {
+          "label": "Non-invasive telemonitoring modalities may be considered",
+          "values": [
+            "IIb",
+            "B1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt26-p74",
+      "source_page": 74,
+      "label": "Recommendation Table 26 — Recommendations for long-term follow-up (see Evidence Tables 101 and 102)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Proactive discussion regarding HF trajectory, goals",
+          "values": [
+            "I",
+            "B1"
+          ]
+        },
+        {
+          "label": "Access to an integrated HF palliative",
+          "values": [
+            "I",
+            "B2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt27-p74",
+      "source_page": 74,
+      "label": "Recommendation Table 27 — Recommendations for heart failure and pregnancy (see Evidence Tables 103–107)",
+      "column_headers": [
+        "Recommendations",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Pre-conception care and counselling is recommended",
+          "values": [
+            "I",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt27-p74-right",
+      "source_page": 74,
+      "label": "Recommendation Table 27 — Recommendations for heart failure and pregnancy (see Evidence Tables 103–107)",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "In pregnant women with HFrEF, it",
+          "values": [
+            "I",
+            "C"
+          ]
+        },
+        {
+          "label": "ACE-Is, ARBs, ARNIs, MRAs, ivabradine, and",
+          "values": [
+            "III",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt28-p77",
+      "source_page": 77,
+      "label": "Recommendation Table 28 — Recommendations for cardiac amyloidosis (see Evidence Tables 108–111)",
+      "column_headers": [
+        "Recommendation",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        {
+          "label": "Treatment with a TTR silencer (vutrisiran)",
+          "values": [
+            "I",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-p8",
+      "source_page": 8,
+      "label": "Table 1 Classes of recommendations",
+      "column_headers": [
+        "Class of recommendation",
+        "Definition",
+        "Wording to use"
+      ],
+      "rows": [
+        {
+          "label": "I",
+          "values": [
+            "Evidence and/or general agreement that a given treatment or procedure is beneficial, useful, effective.",
+            "“is recommended” or “is indicated”"
+          ]
+        },
+        {
+          "label": "II",
+          "values": [
+            "Conflicting evidence and/or a divergence of opinion about the usefulness/efficacy of the given treatment or procedure.",
+            null
+          ]
+        },
+        {
+          "label": "IIa",
+          "values": [
+            "Weight of evidence/opinion is in favour of usefulness/efficacy.",
+            "“should be considered”"
+          ]
+        },
+        {
+          "label": "IIb",
+          "values": [
+            "Usefulness/efficacy is less well established by evidence/opinion.",
+            "“may be considered”"
+          ]
+        },
+        {
+          "label": "III",
+          "values": [
+            "Evidence or general agreement that the given treatment or procedure is not useful/effective, and in some cases may be harmful.",
+            "“is not recommended”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t2-p9",
+      "source_page": 9,
+      "label": "Table 2 Levels of evidence—therapy and prevention",
+      "column_headers": [
+        "Level of evidence",
+        "Definition"
+      ],
+      "rows": [
+        {
+          "label": "A",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "B1",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "B2",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "C",
+          "values": [
+            "Preliminary evidence from non-randomized studies without careful control of major sources of bias, a single small, underpowered randomized controlled trial, or expert consensus."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t3-p9",
+      "source_page": 9,
+      "label": "Table 3 Levels of evidence—diagnostic tests and prediction models",
+      "column_headers": [
+        "Level of evidence",
+        "Diagnostic test",
+        "Prediction model (including diagnostic and prognostic models)"
+      ],
+      "rows": [
+        {
+          "label": "A",
+          "values": [
+            "Conclusive evidence of adequate diagnostic ability from at least two high-quality studies",
+            "Conclusive evidence of adequate predictive ability from at least one high-quality derivation study, and two or more external validation studies of at least moderate quality."
+          ]
+        },
+        {
+          "label": "B",
+          "values": [
+            "Suggestive evidence of adequate diagnostic ability from a single high-quality or at least two moderate-quality studies.",
+            "Suggestive evidence of adequate predictive ability from one or more derivation and one or more external validation studies of at least moderate quality."
+          ]
+        },
+        {
+          "label": "C",
+          "values": [
+            "Preliminary evidence of adequate diagnostic ability from a single moderate-quality study, any number of low-quality studies, or expert consensus.",
+            "Preliminary evidence of adequate predictive ability from a derivation study of at least moderate quality, but with external validation absent or in a low-quality study, or a derivation study of low quality (irrespective of external validation)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4-p11",
+      "source_page": 11,
+      "label": "Table 4 New concepts",
+      "column_headers": [
+        "New concepts"
+      ],
+      "rows": [
+        {
+          "label": "HFrEF has been expanded to include LVEF up to 50%",
+          "values": []
+        },
+        {
+          "label": "HFmrEF has been removed",
+          "values": []
+        },
+        {
+          "label": "HFpEF includes LVEF from 50% and above",
+          "values": []
+        },
+        {
+          "label": "Decompensated HF replaces acute HF",
+          "values": []
+        },
+        {
+          "label": "Stages of HF (A–D) ranging from risk factors to advanced HF have been adopted",
+          "values": []
+        },
+        {
+          "label": "New classifications for medical and interventional therapy have been introduced",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t7-p22",
+      "source_page": 22,
+      "label": "Table 7 Symptoms and signs of heart failure",
+      "column_headers": [
+        "Symptoms",
+        "Signs"
+      ],
+      "rows": [
+        {
+          "label": "Typical",
+          "values": [
+            "More specific"
+          ]
+        },
+        {
+          "label": "Dyspnoea",
+          "values": [
+            "Elevated jugular venous pressure"
+          ]
+        },
+        {
+          "label": "Orthopnoea",
+          "values": [
+            "Hepatojugular reflux"
+          ]
+        },
+        {
+          "label": "Paroxysmal nocturnal dyspnoea",
+          "values": [
+            "Third heart sound (gallop rhythm)"
+          ]
+        },
+        {
+          "label": "Reduced exercise tolerance",
+          "values": [
+            "Laterally displaced apical impulse"
+          ]
+        },
+        {
+          "label": "Fatigue, tiredness, increased time to recover after exercise",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "Ankle oedema",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "Less typical",
+          "values": [
+            "Less specific"
+          ]
+        },
+        {
+          "label": "Nocturnal cough",
+          "values": [
+            "Weight gain (>2 kg/week)"
+          ]
+        },
+        {
+          "label": "Wheezing",
+          "values": [
+            "Weight loss (in advanced HF)"
+          ]
+        },
+        {
+          "label": "Bloated feeling",
+          "values": [
+            "Tissue wasting (cachexia)"
+          ]
+        },
+        {
+          "label": "Loss of appetite",
+          "values": [
+            "Cardiac murmur"
+          ]
+        },
+        {
+          "label": "Confusion (especially in the",
+          "values": [
+            "Peripheral oedema (ankle, sacral, scrotal)"
+          ]
+        },
+        {
+          "label": "Depression",
+          "values": [
+            "Pulmonary crepitations"
+          ]
+        },
+        {
+          "label": "Palpitations",
+          "values": [
+            "Pleural effusion"
+          ]
+        },
+        {
+          "label": "Dizziness",
+          "values": [
+            "Tachycardia"
+          ]
+        },
+        {
+          "label": "Syncope",
+          "values": [
+            "Irregular pulse"
+          ]
+        },
+        {
+          "label": "Bendopnoea",
+          "values": [
+            "Tachypnoea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t8-p22",
+      "source_page": 22,
+      "label": "Table 8 New York Heart Association functional classification based on severity of symptoms and physical activity",
+      "column_headers": [
+        "NYHA class",
+        "Severity of symptoms and physical activity"
+      ],
+      "rows": [
+        {
+          "label": "Class I",
+          "values": [
+            "No limitation of physical activity. Ordinary physical activity does not cause undue breathlessness, fatigue, or palpitations."
+          ]
+        },
+        {
+          "label": "Class II",
+          "values": [
+            "Slight limitation of physical activity. Comfortable at rest, but ordinary physical activity results in undue breathlessness, fatigue, or palpitations."
+          ]
+        },
+        {
+          "label": "Class III",
+          "values": [
+            "Marked limitation of physical activity. Comfortable at rest, but less than ordinary activity results in undue breathlessness, fatigue, or palpitations."
+          ]
+        },
+        {
+          "label": "Class IV",
+          "values": [
+            "Unable to carry on any physical activity without discomfort. Symptoms at rest can be present. If any physical activity is undertaken, discomfort is increased."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t9-p24",
+      "source_page": 24,
+      "label": "Table 9 Causes for increase or decrease in natriuretic peptide levels",
+      "column_headers": [
+        "Causes for increased natriuretic peptide levels"
+      ],
+      "rows": [
+        {
+          "label": "Acute coronary syndrome",
+          "values": []
+        },
+        {
+          "label": "Advanced age",
+          "values": []
+        },
+        {
+          "label": "Atrial fibrillation",
+          "values": []
+        },
+        {
+          "label": "Cardiac contusion",
+          "values": []
+        },
+        {
+          "label": "COPD",
+          "values": []
+        },
+        {
+          "label": "Critical illness",
+          "values": []
+        },
+        {
+          "label": "Female sex",
+          "values": []
+        },
+        {
+          "label": "Kidney dysfunction",
+          "values": []
+        },
+        {
+          "label": "LV hypertrophy",
+          "values": []
+        },
+        {
+          "label": "Myocarditis",
+          "values": []
+        },
+        {
+          "label": "Obstructive sleep apnoea",
+          "values": []
+        },
+        {
+          "label": "Paraneoplastic syndrome",
+          "values": []
+        },
+        {
+          "label": "Pulmonary embolism",
+          "values": []
+        },
+        {
+          "label": "Pulmonary hypertension",
+          "values": []
+        },
+        {
+          "label": "RV pacing",
+          "values": []
+        },
+        {
+          "label": "Severe anaemia",
+          "values": []
+        },
+        {
+          "label": "Severe endocrine dysfunction",
+          "values": []
+        },
+        {
+          "label": "Severe infections (including pneumonia and sepsis)",
+          "values": []
+        },
+        {
+          "label": "Severe liver disease",
+          "values": []
+        },
+        {
+          "label": "Severe metabolic acidosis and diabetic ketoacidosis",
+          "values": []
+        },
+        {
+          "label": "Subarachnoid haemorrhage",
+          "values": []
+        },
+        {
+          "label": "Systemic hypertension",
+          "values": []
+        },
+        {
+          "label": "Valvular heart disease",
+          "values": []
+        },
+        {
+          "label": "Causes for decreased natriuretic peptide levels",
+          "values": []
+        },
+        {
+          "label": "African ancestry",
+          "values": []
+        },
+        {
+          "label": "Beta-blockers",
+          "values": []
+        },
+        {
+          "label": "Constrictive pericarditis",
+          "values": []
+        },
+        {
+          "label": "MRA",
+          "values": []
+        },
+        {
+          "label": "Obesity",
+          "values": []
+        },
+        {
+          "label": "SGLT2-I",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t10-p25",
+      "source_page": 25,
+      "label": "Table 10 Simplified echocardiographic criteria for supporting objective evidence of heart failure with preserved ejection fraction",
+      "column_headers": [
+        "Criteria",
+        "Echocardiographic threshold"
+      ],
+      "rows": [
+        {
+          "label": "LV hypertrophy",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "LA dilatation (volume indexed by BSA)",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "Increased likelihood of elevated LV filling pressure",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "Raised estimated systolic PA pressure",
+          "values": [
+            ">35 mmHg OR TR velocity at rest >2.8 m/s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t11-p36",
+      "source_page": 36,
+      "label": "Table 11 Evidence-based doses of disease-modifying drugs in key randomized trials in patients with heart failure",
+      "column_headers": [
+        "Drug",
+        "Starting dose",
+        "Target dose"
+      ],
+      "rows": [
+        {
+          "label": "ACE-Is",
+          "values": []
+        },
+        {
+          "label": "Captopril",
+          "values": [
+            "6.25 mg t.i.d.",
+            "50 mg t.i.d."
+          ]
+        },
+        {
+          "label": "Enalapril",
+          "values": [
+            "2.5 mg b.i.d.",
+            "10–20 mg b.i.d."
+          ]
+        },
+        {
+          "label": "Lisinopril",
+          "values": [
+            "2.5–5 mg o.d.",
+            "20–35 mg o.d."
+          ]
+        },
+        {
+          "label": "Ramipril",
+          "values": [
+            "1.25–2.5 mg b.i.d.",
+            "5 mg b.i.d."
+          ]
+        },
+        {
+          "label": "Trandolapril",
+          "values": [
+            "0.5 mg o.d.",
+            "4 mg o.d."
+          ]
+        },
+        {
+          "label": "ARNIs",
+          "values": []
+        },
+        {
+          "label": "Sacubitril–valsartan",
+          "values": [
+            null,
+            "97/103 mg b.i.d."
+          ]
+        },
+        {
+          "label": "ARBs",
+          "values": []
+        },
+        {
+          "label": "Candesartan",
+          "values": [
+            "4 mg o.d.",
+            "32 mg o.d."
+          ]
+        },
+        {
+          "label": "Losartan",
+          "values": [
+            "(12.5) 25–50 mg o.d.",
+            "150 mg o.d."
+          ]
+        },
+        {
+          "label": "Valsartan",
+          "values": [
+            "40 mg b.i.d.",
+            "160 mg b.i.d."
+          ]
+        },
+        {
+          "label": "Beta-blockers",
+          "values": []
+        },
+        {
+          "label": "Bisoprolol",
+          "values": [
+            "1.25 mg o.d.",
+            "10 mg o.d."
+          ]
+        },
+        {
+          "label": "Carvedilol",
+          "values": [
+            "3.125 mg b.i.d.",
+            null
+          ]
+        },
+        {
+          "label": "Metoprolol succinate (CR/XL)",
+          "values": [
+            "12.5–25 mg o.d.",
+            "200 mg o.d."
+          ]
+        },
+        {
+          "label": "Nebivolol",
+          "values": [
+            "1.25 mg o.d.",
+            "10 mg o.d."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t11-p37",
+      "source_page": 37,
+      "label": "Table 11 Evidence-based doses of disease-modifying drugs in key randomized trials in patients with heart failure",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "MRAs",
+          "values": []
+        },
+        {
+          "label": "Steroidal",
+          "values": []
+        },
+        {
+          "label": "Eplerenone",
+          "values": [
+            "25 mg o.d.",
+            "50 mg o.d."
+          ]
+        },
+        {
+          "label": "Spironolactone",
+          "values": [
+            null,
+            "50 mg o.d."
+          ]
+        },
+        {
+          "label": "Non-steroidal",
+          "values": []
+        },
+        {
+          "label": "Finerenone",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "label": "SGLT2-Is",
+          "values": []
+        },
+        {
+          "label": "Dapagliflozin",
+          "values": [
+            "10 mg o.d.",
+            "10 mg o.d."
+          ]
+        },
+        {
+          "label": "Empagliflozin",
+          "values": [
+            "10 mg o.d.",
+            "10 mg o.d."
+          ]
+        },
+        {
+          "label": "Other agents",
+          "values": []
+        },
+        {
+          "label": "Digoxin",
+          "values": [
+            "62.5 µg o.d.",
+            "250 µg o.d."
+          ]
+        },
+        {
+          "label": "Digitoxin",
+          "values": [
+            "0.07 mg o.d.",
+            "0.1 mg o.d."
+          ]
+        },
+        {
+          "label": "Ivabradine",
+          "values": [
+            "5 mg b.i.d.",
+            "7.5 mg b.i.d."
+          ]
+        },
+        {
+          "label": "Vericiguat",
+          "values": [
+            "2.5 mg o.d.",
+            "10 mg o.d."
+          ]
+        },
+        {
+          "label": "Hydralazine/isosorbide dinitrate",
+          "values": [
+            "37.5 mg t.i.d./20 mg t.i.d.",
+            "75 mg t.i.d./40 mg t.i.d."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t12-p44",
+      "source_page": 44,
+      "label": "Table 12 Signs, symptoms, and altered laboratory tests in congestion and hypoperfusion profiles",
+      "column_headers": [
+        "Left-sided congestion",
+        "Right-sided congestion",
+        "Hypoperfusion"
+      ],
+      "rows": [
+        {
+          "label": "Dyspnoea",
+          "values": []
+        },
+        {
+          "label": "Orthopnoea",
+          "values": []
+        },
+        {
+          "label": "Cough",
+          "values": []
+        },
+        {
+          "label": "Tachypnoea",
+          "values": []
+        },
+        {
+          "label": "Rales",
+          "values": []
+        },
+        {
+          "label": "S3",
+          "values": []
+        },
+        {
+          "label": "Pleural effusion",
+          "values": []
+        },
+        {
+          "label": "Elevated natriuretic peptides",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t13-p44",
+      "source_page": 44,
+      "label": "Table 13 SCAI classification for cardiogenic shock",
+      "column_headers": [
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "STAGE A",
+          "values": [
+            "A patient who is not currently experiencing signs or symptoms of CS but is at risk for development of CS."
+          ]
+        },
+        {
+          "label": "STAGE B",
+          "values": [
+            "A patient who has clinical evidence of hemodynamic instability (including relative hypotension or tachycardia) without hypoperfusion."
+          ]
+        },
+        {
+          "label": "STAGE C",
+          "values": [
+            "A patient that manifests with hypoperfusion requiring intervention (inotrope, vasopressor, or mechanical support)."
+          ]
+        },
+        {
+          "label": "STAGE D",
+          "values": [
+            "A patient that is similar to stage C but deteriorating with failure to respond to initial interventions."
+          ]
+        },
+        {
+          "label": "STAGE E",
+          "values": [
+            "A patient with refractory shock or cardiac arrest requiring multiple simultaneous acute interventions, including CPR."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t14-p52",
+      "source_page": 52,
+      "label": "Table 14 Criteria for definition of advanced heart failure",
+      "column_headers": [
+        "All the following criteria must be present despite FMT, AMT, and GDIT"
+      ],
+      "rows": [
+        {
+          "label": "Severe and persistent symptoms of HF (NYHA class III or IV)",
+          "values": []
+        },
+        {
+          "label": "Severe cardiac dysfunction defined by at least one of the following",
+          "values": []
+        },
+        {
+          "label": "LVEF ≤30%",
+          "values": []
+        },
+        {
+          "label": "Isolated RV failure (e.g. ARVC)",
+          "values": []
+        },
+        {
+          "label": "Non-operable severe valve abnormalities",
+          "values": []
+        },
+        {
+          "label": "Non-operable severe congenital abnormalities",
+          "values": []
+        },
+        {
+          "label": "Persistently high (or increasing) BNP or NT-proBNP values and severe LV diastolic dysfunction",
+          "values": []
+        },
+        {
+          "label": "Episodes of pulmonary or systemic congestion requiring high-dose i.v. diuretics",
+          "values": []
+        },
+        {
+          "label": "Severe impairment of exercise capacity with inability to exercise",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t15-p53",
+      "source_page": 53,
+      "label": "Table 15 Criteria for high risk of advanced heart failure",
+      "column_headers": [
+        null
+      ],
+      "rows": [
+        {
+          "label": "Rule of three criteria (at least 1)",
+          "values": []
+        },
+        {
+          "label": "HFH (≥2 or ≥1 requiring inotropes within the last year)",
+          "values": []
+        },
+        {
+          "label": "Diuretic resistance",
+          "values": []
+        },
+        {
+          "label": "Intolerance to neurohormonal drugs with onset of cardiorenal syndrome",
+          "values": []
+        },
+        {
+          "label": "I NEED HELP criteria (at least 1)",
+          "values": []
+        },
+        {
+          "label": "Inotropes",
+          "values": []
+        },
+        {
+          "label": "NYHA class III/IV or persistently high natriuretic peptides",
+          "values": []
+        },
+        {
+          "label": "End-organ dysfunction (liver, kidney)",
+          "values": []
+        },
+        {
+          "label": "EF <20% or poor RV function",
+          "values": []
+        },
+        {
+          "label": "Defibrillator shocks",
+          "values": []
+        },
+        {
+          "label": "HFH >1",
+          "values": []
+        },
+        {
+          "label": "Escalating diuretics",
+          "values": []
+        },
+        {
+          "label": "Low blood pressure, high heart rate",
+          "values": []
+        },
+        {
+          "label": "Prognostic medication intolerance or the need to downtitrate",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t16-p57",
+      "source_page": 57,
+      "label": "Table 16 Indications and contraindications for implantation of a left ventricular assist device",
+      "column_headers": [
+        "Indications"
+      ],
+      "rows": [
+        {
+          "label": "HF with severely reduced LVEF and one of the following",
+          "values": []
+        },
+        {
+          "label": "INTERMACS 1–2 with neurological and other end-organ recovery but no cardiac recovery on temporary MCS",
+          "values": []
+        },
+        {
+          "label": "INTERMACS 2–4",
+          "values": []
+        },
+        {
+          "label": "Severe symptoms and signs (NYHA class III/IV; INTERMACS >4)",
+          "values": []
+        },
+        {
+          "label": "Unable to exercise due to HF or, if able to perform CPET, with",
+          "values": []
+        },
+        {
+          "label": "Repeated HFH within the previous 12 months without an obvious precipitating cause",
+          "values": []
+        },
+        {
+          "label": "Contraindications",
+          "values": []
+        },
+        {
+          "label": "Absolute",
+          "values": []
+        },
+        {
+          "label": "Severe right ventricular dysfunction despite euvolaemic status",
+          "values": []
+        },
+        {
+          "label": "Severe irreversible end-organ (kidney and/or liver) disease",
+          "values": []
+        },
+        {
+          "label": "Severe irreversible neurological disease",
+          "values": []
+        },
+        {
+          "label": "Severe pulmonary disease",
+          "values": []
+        },
+        {
+          "label": "Contraindication to long-term oral anticoagulation",
+          "values": []
+        },
+        {
+          "label": "Medical non-adherence and/or other psychosocial limitations",
+          "values": []
+        },
+        {
+          "label": "Relative",
+          "values": []
+        },
+        {
+          "label": "Obesity or malnutrition",
+          "values": []
+        },
+        {
+          "label": "Musculoskeletal disease that impairs rehabilitation",
+          "values": []
+        },
+        {
+          "label": "Malignancy (depending on type and prognosis)",
+          "values": []
+        },
+        {
+          "label": "Severe peripheral arterial disease",
+          "values": []
+        },
+        {
+          "label": "Systemic infection",
+          "values": []
+        },
+        {
+          "label": "Impaired cognitive function",
+          "values": []
+        },
+        {
+          "label": "Frailty",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t17-p58",
+      "source_page": 58,
+      "label": "Table 17 Indications and contraindications for heart transplantation",
+      "column_headers": [
+        "Indications"
+      ],
+      "rows": [
+        {
+          "label": "Advanced HF and no other therapeutic option (except for durable MCS as BTT)",
+          "values": []
+        },
+        {
+          "label": "Absolute contraindications",
+          "values": []
+        },
+        {
+          "label": "Inability to comply with the therapeutic regimen (e.g. dementia)",
+          "values": []
+        },
+        {
+          "label": "Serious comorbidities with poor prognosis, not reversible with heart transplantation",
+          "values": []
+        },
+        {
+          "label": "Other contraindications",
+          "values": []
+        },
+        {
+          "label": "Active infection",
+          "values": []
+        },
+        {
+          "label": "Severe peripheral arterial or cerebrovascular disease",
+          "values": []
+        },
+        {
+          "label": "Elevated pulmonary vascular resistance (if pharmacologically irreversible)",
+          "values": []
+        },
+        {
+          "label": "Cancer",
+          "values": []
+        },
+        {
+          "label": "Irreversible liver dysfunction (cirrhosis) or irreversible kidney dysfunction",
+          "values": []
+        },
+        {
+          "label": "Systemic disease with multiorgan involvement",
+          "values": []
+        },
+        {
+          "label": "Alcohol or substance abuse or active smoking within the past 6 months",
+          "values": []
+        },
+        {
+          "label": "Psychological instability",
+          "values": []
+        },
+        {
+          "label": "Insufficient social support to achieve compliant care in the outpatient setting",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t18-p59",
+      "source_page": 59,
+      "label": "Table 18 Updated definitions for the CHA2DS2-VA score",
+      "column_headers": [
+        null,
+        "Description",
+        "Point"
+      ],
+      "rows": [
+        {
+          "label": "C",
+          "values": [
+            "Chronic HF stage B, C, D",
+            "1"
+          ]
+        },
+        {
+          "label": "H",
+          "values": [
+            "Hypertension",
+            "1"
+          ]
+        },
+        {
+          "label": "A",
+          "values": [
+            "Age ≥75 years",
+            "2"
+          ]
+        },
+        {
+          "label": "D",
+          "values": [
+            "Diabetes mellitus",
+            "1"
+          ]
+        },
+        {
+          "label": "S",
+          "values": [
+            "Stroke/transient ischaemic attack/arterial thromboembolism",
+            "2"
+          ]
+        },
+        {
+          "label": "V",
+          "values": [
+            "Vascular disease (CAD and/or PAD)",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t19-p63",
+      "source_page": 63,
+      "label": "Table 19 Selection criteria for mitral transcatheter edge-to-edge repair in heart failure with reduced ejection fraction",
+      "column_headers": [
+        "Clinical and echocardiographic criteria"
+      ],
+      "rows": [
+        {
+          "label": "Optimized FMT and other GDIT (i.e. CRT) if needed",
+          "values": []
+        },
+        {
+          "label": "NYHA class ≥II",
+          "values": []
+        },
+        {
+          "label": "At least one HFH within the last year",
+          "values": []
+        },
+        {
+          "label": "Increased natriuretic peptide levels (BNP ≥300 pg/mL or NT-proBNP ≥1000 pg/mL)",
+          "values": []
+        },
+        {
+          "label": "No stage D (advanced) HF",
+          "values": []
+        },
+        {
+          "label": "No CAD requiring revascularization",
+          "values": []
+        },
+        {
+          "label": "No hypertrophic, restrictive, or infiltrative cardiomyopathies",
+          "values": []
+        },
+        {
+          "label": "LVEF 20%–50%",
+          "values": []
+        },
+        {
+          "label": "LVESD ≤70 mm",
+          "values": []
+        },
+        {
+          "label": "Anatomy deemed suitable for mitral TEER",
+          "values": []
+        },
+        {
+          "label": "sPAP ≤70 mmHg",
+          "values": []
+        },
+        {
+          "label": "No severe RV dysfunction",
+          "values": []
+        },
+        {
+          "label": "No severe aortic and/or tricuspid valve disease",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "t20-p75",
+      "source_page": 75,
+      "label": "Table 20 ‘Red flags’ for most common forms of cardiac amyloidosis",
+      "column_headers": [
+        "Category",
+        "Red flag",
+        "TTR",
+        "AL"
+      ],
+      "rows": [
+        {
+          "label": "Extracardiac",
+          "values": [
+            "Polyneuropathy",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "label": "Cardiac clinical",
+          "values": [
+            "Hypotension or normotension if previously hypertensive",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "label": "ECG",
+          "values": [
+            "Pseudo-infarct ECG pattern",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "label": "Laboratory",
+          "values": [
+            "Disproportionally elevated NT-proBNP relative to HF severity",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "label": "Echocardiography",
+          "values": [
+            "Granular sparkling of myocardium",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "label": "CMR",
+          "values": [
+            "Global subendocardial or transmural LGE",
+            "X",
+            "X"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fig2-hf-stages",
+      "source_page": 17,
+      "label": "Figure 2 Heart failure stages and classifications",
+      "column_headers": [
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "STAGE A",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "STAGE B",
+          "values": [
+            null
+          ]
+        },
+        {
+          "label": "STAGE C",
+          "values": [
+            "Individuals with current or prior symptoms and/or signs of HF caused by a structural and/or functional cardiac abnormality."
+          ]
+        },
+        {
+          "label": "STAGE D",
+          "values": [
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fig12-phases-goals",
+      "source_page": 45,
+      "label": "Figure 12 Phases and goals for in-hospital management of decompensated heart failure",
+      "column_headers": [
+        "Phases",
+        "Goals"
+      ],
+      "rows": [
+        {
+          "label": "Initial management",
+          "values": [
+            "Manage life-threatening conditions Treat specific aetiology or precipitating factors Initiate haemodynamic stabilization Initiate treatment of decongenstion"
+          ]
+        },
+        {
+          "label": "Stabilization",
+          "values": [
+            "Consolidate haemodynamic stabilization Attempt full decongestion and initiate oral diuretics Initiate and/or optimize FMT Identify HF aetiology and relevant comorbidities"
+          ]
+        },
+        {
+          "label": "Pre-discharge and early post-discharge",
+          "values": [
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fig17-intermacs",
+      "source_page": 55,
+      "label": "Figure 17 INTERMACS classification",
+      "column_headers": [
+        null,
+        null,
+        null
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "values": [
+            "Critical cardiogenic shock",
+            null
+          ]
+        },
+        {
+          "label": "2",
+          "values": [
+            "Progressive decline",
+            null
+          ]
+        },
+        {
+          "label": "3",
+          "values": [
+            "Stable on inotrope or inotrope dependent",
+            null
+          ]
+        },
+        {
+          "label": "4",
+          "values": [
+            "Resting symptoms",
+            null
+          ]
+        },
+        {
+          "label": "5",
+          "values": [
+            "Housebound",
+            null
+          ]
+        },
+        {
+          "label": "6",
+          "values": [
+            "Exertion limited",
+            null
+          ]
+        },
+        {
+          "label": "7",
+          "values": [
+            "Advanced NYHA Class III",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fig22-follow-up",
+      "source_page": 73,
+      "label": "Figure 22 Long-term follow-up of patients with stable heart failure—what—when—who",
+      "column_headers": [
+        null,
+        "Stage A",
+        "Stage B",
+        "Stage C",
+        "Stage D"
+      ],
+      "rows": [
+        {
+          "label": "What",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "When",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Who",
+          "values": [
+            "General practitioner/Cardiologist",
+            "Cardiologist/General practitioner",
+            "HF-MDT/General practitioner",
+            "HF-MDT/Advanced HF centre /General practitioner/Palliative care"
+          ]
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "source_page": 10,
+      "label": "Figure 1 Central illustration. Management of heart failure",
+      "bbox_xyxy": [
+        146.5,
+        70.4,
+        454.4,
+        461.2
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig2",
+      "source_page": 17,
+      "label": "Figure 2 Heart failure stages and classifications",
+      "bbox_xyxy": [
+        92.1,
+        281.0,
+        498.0,
+        649.4
+      ],
+      "route_class": "table-from-image"
+    },
+    {
+      "id": "fig3",
+      "source_page": 18,
+      "label": "Figure 3 New nomenclature for heart failure therapies",
+      "bbox_xyxy": [
+        69.6,
+        360.7,
+        531.5,
+        711.6
+      ],
+      "route_class": "illustration-noted"
+    },
+    {
+      "id": "fig4",
+      "source_page": 23,
+      "label": "Figure 4 Diagnostic algorithm for chronic heart failure presenting in the outpatient or community setting",
+      "bbox_xyxy": [
+        74.1,
+        65.1,
+        514.1,
+        660.4
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig5",
+      "source_page": 26,
+      "label": "Figure 5 Major contributing causes of heart failure with reduced ejection fraction",
+      "bbox_xyxy": [
+        65.8,
+        75.7,
+        535.1,
+        590.2
+      ],
+      "route_class": "illustration-noted"
+    },
+    {
+      "id": "fig6",
+      "source_page": 27,
+      "label": "Figure 6 Major risk factors of heart failure with preserved ejection fraction",
+      "bbox_xyxy": [
+        56.4,
+        75.9,
+        535.4,
+        601.1
+      ],
+      "route_class": "illustration-noted"
+    },
+    {
+      "id": "fig7",
+      "source_page": 28,
+      "label": "Figure 7 Multiparametric approach to aetiology assessment in heart failure",
+      "bbox_xyxy": [
+        89.5,
+        281.8,
+        509.9,
+        688.7
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig8",
+      "source_page": 29,
+      "label": "Figure 8 Diagnosis of heart failure due to ischaemic aetiology",
+      "bbox_xyxy": [
+        96.9,
+        389.6,
+        493.0,
+        703.9
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig9",
+      "source_page": 31,
+      "label": "Figure 9 Diagnosing arrhythmia-associated heart failure and heart failure with abnormal cardiac conduction",
+      "bbox_xyxy": [
+        118.8,
+        60.5,
+        470.8,
+        530.7
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig10",
+      "source_page": 40,
+      "label": "Figure 10 Indications for cardiac resynchronization therapy in heart failure",
+      "bbox_xyxy": [
+        95.9,
+        383.5,
+        506.7,
+        649.8
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig11",
+      "source_page": 43,
+      "label": "Figure 11 Diagnosing decompensated heart failure",
+      "bbox_xyxy": [
+        103.8,
+        65.8,
+        485.2,
+        520.3
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig12",
+      "source_page": 45,
+      "label": "Figure 12 Phases and goals for in-hospital management of decompensated heart failure",
+      "bbox_xyxy": [
+        77.3,
+        74.6,
+        512.3,
+        460.1
+      ],
+      "route_class": "table-from-image"
+    },
+    {
+      "id": "fig13",
+      "source_page": 46,
+      "label": "Figure 13 Initial management of decompensated heart failure",
+      "bbox_xyxy": [
+        71.2,
+        65.2,
+        526.0,
+        397.3
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig14",
+      "source_page": 47,
+      "label": "Figure 14 Tools used for assessment of decongestion during the pre-discharge phase",
+      "bbox_xyxy": [
+        74.8,
+        68.6,
+        514.8,
+        458.5
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig15",
+      "source_page": 49,
+      "label": "Figure 15 Management of decongestion",
+      "bbox_xyxy": [
+        79.8,
+        67.4,
+        510.1,
+        644.6
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig16",
+      "source_page": 53,
+      "label": "Figure 16 Triage and timely referral of patients with advanced heart failure",
+      "bbox_xyxy": [
+        114.6,
+        60.5,
+        475.0,
+        331.5
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig17",
+      "source_page": 55,
+      "label": "Figure 17 INTERMACS classification",
+      "bbox_xyxy": [
+        97.0,
+        66.0,
+        488.2,
+        566.4
+      ],
+      "route_class": "table-from-image"
+    },
+    {
+      "id": "fig18",
+      "source_page": 56,
+      "label": "Figure 18 Treatment for advanced heart failure",
+      "bbox_xyxy": [
+        105.2,
+        60.4,
+        495.7,
+        492.0
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig19",
+      "source_page": 61,
+      "label": "Figure 19 Management of coronary artery disease in patients with heart failure",
+      "bbox_xyxy": [
+        124.0,
+        235.6,
+        466.3,
+        662.8
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig20",
+      "source_page": 63,
+      "label": "Figure 20 Management of secondary mitral regurgitation in patients with heart failure with reduced ejection fraction",
+      "bbox_xyxy": [
+        88.9,
+        65.0,
+        499.6,
+        408.0
+      ],
+      "route_class": "flowchart-kept"
+    },
+    {
+      "id": "fig21",
+      "source_page": 70,
+      "label": "Figure 21 Core members of the heart failure team with expanded team members depending on patient needs and local availability",
+      "bbox_xyxy": [
+        100.1,
+        68.2,
+        500.9,
+        706.6
+      ],
+      "route_class": "illustration-noted"
+    },
+    {
+      "id": "fig22",
+      "source_page": 73,
+      "label": "Figure 22 Long-term follow-up of patients with stable heart failure—what—when—who",
+      "bbox_xyxy": [
+        51.1,
+        65.1,
+        535.0,
+        411.4
+      ],
+      "route_class": "table-from-image"
+    },
+    {
+      "id": "fig23",
+      "source_page": 76,
+      "label": "Figure 23 Diagnosis and treatment of cardiac amyloidosis in heart failure patients",
+      "bbox_xyxy": [
+        106.6,
+        66.0,
+        492.9,
+        663.9
+      ],
+      "route_class": "flowchart-kept"
+    }
+  ],
+  "table_segments": [
+    {
+      "id": "t5-p11",
+      "source_page": 11,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        285.4,
+        552.8,
+        755.4
+      ]
+    },
+    {
+      "id": "t5-p12",
+      "source_page": 12,
+      "continues": "t5",
+      "bbox_xyxy": [
+        42.5,
+        59.0,
+        558.4,
+        712.0
+      ]
+    },
+    {
+      "id": "t5-p13",
+      "source_page": 13,
+      "continues": "t5",
+      "bbox_xyxy": [
+        36.9,
+        59.0,
+        552.8,
+        161.0
+      ]
+    },
+    {
+      "id": "t6-p13",
+      "source_page": 13,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        306.6,
+        552.8,
+        733.6
+      ]
+    },
+    {
+      "id": "t6-p14",
+      "source_page": 14,
+      "continues": "t6",
+      "bbox_xyxy": [
+        42.5,
+        59.0,
+        558.4,
+        705.0
+      ]
+    },
+    {
+      "id": "t6-p15",
+      "source_page": 15,
+      "continues": "t6",
+      "bbox_xyxy": [
+        36.9,
+        59.0,
+        552.8,
+        493.0
+      ]
+    },
+    {
+      "id": "rt1-p19",
+      "source_page": 19,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        533.3,
+        552.8,
+        716.3
+      ]
+    },
+    {
+      "id": "rt1-p20",
+      "source_page": 20,
+      "continues": "rt1",
+      "bbox_xyxy": [
+        42.5,
+        59.0,
+        291.5,
+        265.0
+      ]
+    },
+    {
+      "id": "rt2-p21",
+      "source_page": 21,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        94.0,
+        552.8,
+        251.0
+      ]
+    },
+    {
+      "id": "rt3-p24",
+      "source_page": 24,
+      "continues": null,
+      "bbox_xyxy": [
+        309.5,
+        189.8,
+        558.4,
+        456.8
+      ]
+    },
+    {
+      "id": "rt4-p30",
+      "source_page": 30,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        261.6,
+        558.4,
+        639.5
+      ]
+    },
+    {
+      "id": "rt5-p37",
+      "source_page": 37,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        449.9,
+        552.8,
+        730.9
+      ]
+    },
+    {
+      "id": "rt5-p38",
+      "source_page": 38,
+      "continues": "rt5",
+      "bbox_xyxy": [
+        42.5,
+        59.0,
+        558.4,
+        249.0
+      ]
+    },
+    {
+      "id": "rt6-p39",
+      "source_page": 39,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        94.0,
+        552.8,
+        663.0
+      ]
+    },
+    {
+      "id": "rt7-p41",
+      "source_page": 41,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        333.0,
+        285.8,
+        733.0
+      ]
+    },
+    {
+      "id": "rt7-p41-right",
+      "source_page": 41,
+      "continues": "rt7",
+      "bbox_xyxy": [
+        303.8,
+        59.0,
+        552.8,
+        265.0
+      ]
+    },
+    {
+      "id": "rt8-p47",
+      "source_page": 47,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        621.6,
+        552.8,
+        693.5
+      ]
+    },
+    {
+      "id": "rt9-p50",
+      "source_page": 50,
+      "continues": null,
+      "bbox_xyxy": [
+        309.5,
+        356.0,
+        558.4,
+        729.0
+      ]
+    },
+    {
+      "id": "rt9-p51",
+      "source_page": 51,
+      "continues": "rt9",
+      "bbox_xyxy": [
+        36.9,
+        59.0,
+        285.8,
+        395.0
+      ]
+    },
+    {
+      "id": "rt10-p52",
+      "source_page": 52,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        94.0,
+        291.5,
+        458.0
+      ]
+    },
+    {
+      "id": "rt11-p53",
+      "source_page": 53,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        590.0,
+        552.8,
+        735.0
+      ]
+    },
+    {
+      "id": "rt11-p54",
+      "source_page": 54,
+      "continues": "rt11",
+      "bbox_xyxy": [
+        42.5,
+        59.0,
+        291.5,
+        107.0
+      ]
+    },
+    {
+      "id": "rt12-p54",
+      "source_page": 54,
+      "continues": null,
+      "bbox_xyxy": [
+        309.5,
+        240.4,
+        558.4,
+        506.4
+      ]
+    },
+    {
+      "id": "rt13-p57",
+      "source_page": 57,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        201.4,
+        552.8,
+        357.4
+      ]
+    },
+    {
+      "id": "rt14-p58",
+      "source_page": 58,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        612.1,
+        291.5,
+        695.1
+      ]
+    },
+    {
+      "id": "rt15-p59",
+      "source_page": 59,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        634.8,
+        552.8,
+        734.8
+      ]
+    },
+    {
+      "id": "rt15-p60",
+      "source_page": 60,
+      "continues": "rt15",
+      "bbox_xyxy": [
+        42.5,
+        59.0,
+        291.5,
+        485.0
+      ]
+    },
+    {
+      "id": "rt16-p62",
+      "source_page": 62,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        228.3,
+        291.5,
+        404.3
+      ]
+    },
+    {
+      "id": "rt17-p64",
+      "source_page": 64,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        192.0,
+        291.5,
+        501.0
+      ]
+    },
+    {
+      "id": "rt18-p65",
+      "source_page": 65,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        330.8,
+        552.8,
+        486.8
+      ]
+    },
+    {
+      "id": "rt19-p67",
+      "source_page": 67,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        94.0,
+        552.8,
+        214.0
+      ]
+    },
+    {
+      "id": "rt20-p68",
+      "source_page": 68,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        560.1,
+        291.5,
+        704.1
+      ]
+    },
+    {
+      "id": "rt21-p68",
+      "source_page": 68,
+      "continues": null,
+      "bbox_xyxy": [
+        309.5,
+        630.1,
+        558.4,
+        713.1
+      ]
+    },
+    {
+      "id": "rt22-p69",
+      "source_page": 69,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        463.5,
+        285.8,
+        583.5
+      ]
+    },
+    {
+      "id": "rt23-p69",
+      "source_page": 69,
+      "continues": null,
+      "bbox_xyxy": [
+        303.8,
+        520.1,
+        552.8,
+        713.1
+      ]
+    },
+    {
+      "id": "rt24-p72",
+      "source_page": 72,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        168.6,
+        291.5,
+        446.6
+      ]
+    },
+    {
+      "id": "rt25-p72",
+      "source_page": 72,
+      "continues": null,
+      "bbox_xyxy": [
+        309.5,
+        401.7,
+        558.4,
+        521.7
+      ]
+    },
+    {
+      "id": "rt26-p74",
+      "source_page": 74,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        215.6,
+        291.5,
+        347.6
+      ]
+    },
+    {
+      "id": "rt27-p74",
+      "source_page": 74,
+      "continues": null,
+      "bbox_xyxy": [
+        42.5,
+        638.9,
+        291.5,
+        734.9
+      ]
+    },
+    {
+      "id": "rt27-p74-right",
+      "source_page": 74,
+      "continues": "rt27",
+      "bbox_xyxy": [
+        309.5,
+        59.0,
+        558.4,
+        180.0
+      ]
+    },
+    {
+      "id": "rt28-p77",
+      "source_page": 77,
+      "continues": null,
+      "bbox_xyxy": [
+        36.9,
+        235.5,
+        285.8,
+        342.5
+      ]
+    }
+  ]
+}
